@@ -3382,7 +3382,7 @@
    "alza": 3,
    "baja": 0,
    "importantes": 2,
-   "noticias": 20
+   "noticias": 23
   },
   "cobre": {
    "alza": 4,
@@ -3394,25 +3394,25 @@
    "alza": 2,
    "baja": 2,
    "importantes": 5,
-   "noticias": 13
+   "noticias": 15
   },
   "energia": {
-   "alza": 6,
-   "baja": 10,
-   "importantes": 10,
-   "noticias": 61
+   "alza": 7,
+   "baja": 11,
+   "importantes": 11,
+   "noticias": 74
   },
   "m:acero": {
    "alza": 2,
    "baja": 0,
    "importantes": 1,
-   "noticias": 5
+   "noticias": 6
   },
   "m:aluminio": {
    "alza": 0,
    "baja": 1,
    "importantes": 2,
-   "noticias": 3
+   "noticias": 4
   },
   "m:aove": {
    "alza": 1,
@@ -3421,6 +3421,12 @@
    "noticias": 1
   },
   "m:carbon": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 1
+  },
+  "m:cemento": {
    "alza": 0,
    "baja": 0,
    "importantes": 0,
@@ -3436,13 +3442,19 @@
    "alza": 0,
    "baja": 4,
    "importantes": 1,
-   "noticias": 27
+   "noticias": 32
   },
   "m:electricidad": {
    "alza": 0,
    "baja": 1,
    "importantes": 0,
-   "noticias": 4
+   "noticias": 5
+  },
+  "m:frutas": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 1
   },
   "m:gas": {
    "alza": 0,
@@ -3454,19 +3466,19 @@
    "alza": 0,
    "baja": 0,
    "importantes": 2,
-   "noticias": 2
+   "noticias": 3
   },
   "m:maiz": {
    "alza": 0,
    "baja": 0,
    "importantes": 0,
-   "noticias": 4
+   "noticias": 6
   },
   "m:petroleo": {
-   "alza": 5,
-   "baja": 5,
+   "alza": 6,
+   "baja": 6,
    "importantes": 7,
-   "noticias": 23
+   "noticias": 28
   },
   "m:soja": {
    "alza": 0,
@@ -3480,6 +3492,12 @@
    "importantes": 0,
    "noticias": 8
   },
+  "m:vacuno": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 1
+  },
   "m:zinc": {
    "alza": 0,
    "baja": 1,
@@ -3487,10 +3505,10 @@
    "noticias": 2
   },
   "oro": {
-   "alza": 16,
+   "alza": 17,
    "baja": 4,
    "importantes": 4,
-   "noticias": 76
+   "noticias": 83
   },
   "paladio": {
    "alza": 0,
@@ -3499,10 +3517,10 @@
    "noticias": 1
   },
   "plata": {
-   "alza": 5,
+   "alza": 6,
    "baja": 2,
    "importantes": 2,
-   "noticias": 28
+   "noticias": 33
   },
   "platino": {
    "alza": 2,
