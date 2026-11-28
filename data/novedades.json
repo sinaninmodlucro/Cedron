@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T12:06:59Z",
+ "actualizado": "2026-11-28T13:26:56Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -3190,6 +3190,22 @@
    "nombre": "Abono complejo 15-15-15",
    "tipo": "tendencia",
    "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-28",
+   "cambio_pct": -1.1868832606412694,
+   "clave": "apoyo:electricidad:espana",
+   "dato": "2026-11-29",
+   "diaria": true,
+   "enlace": "materias/electricidad.html",
+   "fecha": "2026-11-28",
+   "materia": "electricidad",
+   "nombre": "Electricidad",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 208.885
   }
  ],
  "medidas": [
@@ -3523,7 +3539,7 @@
    "valor": 5.206143157509827
   },
   "apoyo:electricidad:espana": {
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "info": {
     "ambito": "España",
     "enlace": "materias/electricidad.html",
@@ -3603,10 +3619,14 @@
     [
      "2026-11-28",
      211.394
+    ],
+    [
+     "2026-11-29",
+     208.885
     ]
    ],
    "tendencia": "alza",
-   "valor": 211.394
+   "valor": 208.885
   },
   "apoyo:estano:global": {
    "fecha": "2026-10",
