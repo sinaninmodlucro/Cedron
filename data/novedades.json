@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T23:03:34Z",
+ "actualizado": "2026-11-29T00:02:47Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -3206,6 +3206,34 @@
    "tipo_serie": "apoyo",
    "unidad": "€/MWh",
    "valor": 208.885
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-27",
+   "cambio_pct": -3.230715205431356,
+   "clave": "apoyo:gas:espana",
+   "dato": "2026-11-28",
+   "diaria": true,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-11-29",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 82.67
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "España",
+   "antes": "alza",
+   "clave": "apoyo:gas:espana",
+   "enlace": "materias/gas.html",
+   "fecha": "2026-11-29",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
   }
  ],
  "medidas": [
@@ -3654,7 +3682,7 @@
    "valor": 716.9517316939559
   },
   "apoyo:gas:espana": {
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-28",
    "info": {
     "ambito": "España",
     "enlace": "materias/gas.html",
@@ -3738,10 +3766,14 @@
     [
      "2026-11-27",
      85.43
+    ],
+    [
+     "2026-11-28",
+     82.67
     ]
    ],
-   "tendencia": "alza",
-   "valor": 85.43
+   "tendencia": "mixta",
+   "valor": 82.67
   },
   "apoyo:gas:europa": {
    "fecha": "2026-10",
