@@ -3569,20 +3569,20 @@
   "construccion": {
    "alza": 0,
    "baja": 0,
-   "importantes": 0,
-   "noticias": 1
+   "importantes": 1,
+   "noticias": 2
   },
   "energia": {
-   "alza": 1,
-   "baja": 2,
-   "importantes": 4,
-   "noticias": 17
+   "alza": 3,
+   "baja": 5,
+   "importantes": 7,
+   "noticias": 29
   },
   "m:acero": {
    "alza": 0,
    "baja": 0,
-   "importantes": 0,
-   "noticias": 1
+   "importantes": 1,
+   "noticias": 2
   },
   "m:aove": {
    "alza": 0,
@@ -3598,9 +3598,15 @@
   },
   "m:diesel": {
    "alza": 0,
-   "baja": 1,
+   "baja": 2,
+   "importantes": 1,
+   "noticias": 16
+  },
+  "m:electricidad": {
+   "alza": 0,
+   "baja": 0,
    "importantes": 0,
-   "noticias": 11
+   "noticias": 2
   },
   "m:fertilizantes": {
    "alza": 0,
@@ -3621,10 +3627,10 @@
    "noticias": 1
   },
   "m:petroleo": {
-   "alza": 0,
-   "baja": 2,
-   "importantes": 3,
-   "noticias": 9
+   "alza": 2,
+   "baja": 4,
+   "importantes": 5,
+   "noticias": 14
   },
   "m:soja": {
    "alza": 1,
@@ -3639,16 +3645,16 @@
    "noticias": 2
   },
   "oro": {
-   "alza": 2,
-   "baja": 3,
+   "alza": 5,
+   "baja": 4,
    "importantes": 0,
-   "noticias": 24
+   "noticias": 35
   },
   "plata": {
-   "alza": 1,
+   "alza": 2,
    "baja": 0,
    "importantes": 0,
-   "noticias": 12
+   "noticias": 18
   }
  }
 }
