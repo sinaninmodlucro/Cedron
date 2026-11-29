@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T12:10:07Z",
+ "actualizado": "2026-11-29T13:28:00Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -3234,6 +3234,22 @@
    "nombre": "Gas natural",
    "tipo": "tendencia",
    "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-29",
+   "cambio_pct": 6.309213203437292,
+   "clave": "apoyo:electricidad:espana",
+   "dato": "2026-11-30",
+   "diaria": true,
+   "enlace": "materias/electricidad.html",
+   "fecha": "2026-11-29",
+   "materia": "electricidad",
+   "nombre": "Electricidad",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 222.064
   }
  ],
  "medidas": [
@@ -3567,7 +3583,7 @@
    "valor": 5.206143157509827
   },
   "apoyo:electricidad:espana": {
-   "fecha": "2026-11-29",
+   "fecha": "2026-11-30",
    "info": {
     "ambito": "España",
     "enlace": "materias/electricidad.html",
@@ -3651,10 +3667,14 @@
     [
      "2026-11-29",
      208.885
+    ],
+    [
+     "2026-11-30",
+     222.064
     ]
    ],
    "tendencia": "alza",
-   "valor": 208.885
+   "valor": 222.064
   },
   "apoyo:estano:global": {
    "fecha": "2026-10",
