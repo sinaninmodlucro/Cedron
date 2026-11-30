@@ -3707,70 +3707,172 @@
  },
  "2026-11-30": {
   "alimentos": {
+   "alza": 7,
+   "baja": 2,
+   "importantes": 10,
+   "noticias": 49
+  },
+  "cobre": {
+   "alza": 5,
+   "baja": 5,
+   "importantes": 5,
+   "noticias": 36
+  },
+  "construccion": {
+   "alza": 5,
+   "baja": 5,
+   "importantes": 4,
+   "noticias": 36
+  },
+  "energia": {
+   "alza": 30,
+   "baja": 30,
+   "importantes": 39,
+   "noticias": 168
+  },
+  "m:acero": {
+   "alza": 4,
+   "baja": 2,
+   "importantes": 3,
+   "noticias": 23
+  },
+  "m:aluminio": {
+   "alza": 0,
+   "baja": 2,
+   "importantes": 0,
+   "noticias": 3
+  },
+  "m:aove": {
    "alza": 1,
    "baja": 0,
    "importantes": 1,
-   "noticias": 2
+   "noticias": 4
   },
-  "cobre": {
-   "alza": 0,
-   "baja": 0,
-   "importantes": 0,
-   "noticias": 2
-  },
-  "construccion": {
+  "m:arroz": {
    "alza": 0,
    "baja": 0,
    "importantes": 0,
    "noticias": 1
   },
-  "energia": {
-   "alza": 4,
-   "baja": 6,
-   "importantes": 8,
-   "noticias": 32
-  },
-  "m:cobre": {
+  "m:azucar": {
    "alza": 0,
    "baja": 0,
    "importantes": 0,
-   "noticias": 2
+   "noticias": 1
   },
-  "m:diesel": {
+  "m:carbon": {
    "alza": 0,
    "baja": 0,
-   "importantes": 3,
-   "noticias": 9
+   "importantes": 0,
+   "noticias": 1
   },
-  "m:petroleo": {
-   "alza": 4,
+  "m:cerdo": {
+   "alza": 1,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 3
+  },
+  "m:cobre": {
+   "alza": 5,
    "baja": 4,
    "importantes": 5,
-   "noticias": 20
+   "noticias": 31
+  },
+  "m:diesel": {
+   "alza": 1,
+   "baja": 8,
+   "importantes": 9,
+   "noticias": 55
+  },
+  "m:electricidad": {
+   "alza": 5,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 7
+  },
+  "m:fertilizantes": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 6
+  },
+  "m:gas": {
+   "alza": 2,
+   "baja": 5,
+   "importantes": 4,
+   "noticias": 22
+  },
+  "m:leche": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 2,
+   "noticias": 2
+  },
+  "m:maiz": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 3
+  },
+  "m:petroleo": {
+   "alza": 18,
+   "baja": 14,
+   "importantes": 25,
+   "noticias": 74
+  },
+  "m:pollo": {
+   "alza": 1,
+   "baja": 1,
+   "importantes": 0,
+   "noticias": 6
   },
   "m:soja": {
    "alza": 0,
    "baja": 0,
+   "importantes": 1,
+   "noticias": 5
+  },
+  "m:trigo": {
+   "alza": 3,
+   "baja": 0,
+   "importantes": 4,
+   "noticias": 8
+  },
+  "m:vacuno": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 2
+  },
+  "m:zinc": {
+   "alza": 1,
+   "baja": 0,
+   "importantes": 2,
+   "noticias": 10
+  },
+  "oro": {
+   "alza": 33,
+   "baja": 10,
+   "importantes": 7,
+   "noticias": 144
+  },
+  "paladio": {
+   "alza": 0,
+   "baja": 0,
    "importantes": 0,
    "noticias": 1
   },
-  "m:trigo": {
+  "plata": {
+   "alza": 20,
+   "baja": 5,
+   "importantes": 1,
+   "noticias": 54
+  },
+  "platino": {
    "alza": 1,
    "baja": 0,
    "importantes": 1,
-   "noticias": 1
-  },
-  "oro": {
-   "alza": 6,
-   "baja": 0,
-   "importantes": 0,
-   "noticias": 28
-  },
-  "plata": {
-   "alza": 4,
-   "baja": 0,
-   "importantes": 0,
-   "noticias": 11
+   "noticias": 3
   }
  }
 }
