@@ -2426,5 +2426,835 @@
   "previsto": 2.738403540169876,
   "real": null,
   "vence": "2027-10"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 88.11500000000002,
+  "desde": "2026-11",
+  "habitual": 3.6763119335758265,
+  "id": "gas:espana",
+  "noticias": {
+   "alza": 23,
+   "baja": 19,
+   "importantes": 22,
+   "noticias": 165
+  },
+  "plazo": 3,
+  "previsto": 7.976395945273884,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 88.11500000000002,
+  "desde": "2026-11",
+  "habitual": 11.929883337345437,
+  "id": "gas:espana",
+  "noticias": {
+   "alza": 23,
+   "baja": 19,
+   "importantes": 22,
+   "noticias": 165
+  },
+  "plazo": 12,
+  "previsto": 22.40647356275143,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 227.08000000000004,
+  "desde": "2026-12",
+  "habitual": 4.017174964982839,
+  "id": "electricidad:espana",
+  "noticias": {
+   "alza": 23,
+   "baja": 16,
+   "importantes": 7,
+   "noticias": 92
+  },
+  "plazo": 3,
+  "previsto": -3.596943211541792,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 227.08000000000004,
+  "desde": "2026-12",
+  "habitual": 6.205404450693175,
+  "id": "electricidad:espana",
+  "noticias": {
+   "alza": 23,
+   "baja": 16,
+   "importantes": 7,
+   "noticias": 92
+  },
+  "plazo": 12,
+  "previsto": 12.238397680247349,
+  "real": null,
+  "vence": "2027-12"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1.5182333333333335,
+  "desde": "2026-11",
+  "habitual": 0.20202124197901128,
+  "id": "cerdo:espana",
+  "noticias": {
+   "alza": 1,
+   "baja": 3,
+   "importantes": 3,
+   "noticias": 22
+  },
+  "plazo": 3,
+  "previsto": 1.9387886267874244,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1.5182333333333335,
+  "desde": "2026-11",
+  "habitual": 0.6251701038616053,
+  "id": "cerdo:espana",
+  "noticias": {
+   "alza": 1,
+   "baja": 3,
+   "importantes": 3,
+   "noticias": 22
+  },
+  "plazo": 12,
+  "previsto": 1.9499144728489126,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2.3291,
+  "desde": "2026-11",
+  "habitual": 0.4497094389500633,
+  "id": "pollo:espana",
+  "noticias": {
+   "alza": 5,
+   "baja": 2,
+   "importantes": 5,
+   "noticias": 35
+  },
+  "plazo": 3,
+  "previsto": 0.01670008578491533,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2.3291,
+  "desde": "2026-11",
+  "habitual": 2.340240948531269,
+  "id": "pollo:espana",
+  "noticias": {
+   "alza": 5,
+   "baja": 2,
+   "importantes": 5,
+   "noticias": 35
+  },
+  "plazo": 12,
+  "previsto": 2.024803545105369,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 6.690466666666667,
+  "desde": "2026-11",
+  "habitual": 0.8752579867132626,
+  "id": "ternera:espana",
+  "noticias": {
+   "alza": 2,
+   "baja": 1,
+   "importantes": 7,
+   "noticias": 14
+  },
+  "plazo": 3,
+  "previsto": 1.212631242435891,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 6.690466666666667,
+  "desde": "2026-11",
+  "habitual": 3.7378342488162852,
+  "id": "ternera:espana",
+  "noticias": {
+   "alza": 2,
+   "baja": 1,
+   "importantes": 7,
+   "noticias": 14
+  },
+  "plazo": 12,
+  "previsto": 3.9057281086918305,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 0.12916661499999998,
+  "desde": "2026-11",
+  "habitual": 1.2670238432338055,
+  "id": "huevos:espana",
+  "noticias": {
+   "alza": 5,
+   "baja": 2,
+   "importantes": 5,
+   "noticias": 35
+  },
+  "plazo": 3,
+  "previsto": -0.20146711303167253,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 0.12916661499999998,
+  "desde": "2026-11",
+  "habitual": 5.690156793390777,
+  "id": "huevos:espana",
+  "noticias": {
+   "alza": 5,
+   "baja": 2,
+   "importantes": 5,
+   "noticias": 35
+  },
+  "plazo": 12,
+  "previsto": 6.6520041098667715,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 245.38666666666657,
+  "desde": "2026-11",
+  "habitual": 0.811459089602451,
+  "id": "trigo:espana",
+  "noticias": {
+   "alza": 18,
+   "baja": 11,
+   "importantes": 20,
+   "noticias": 122
+  },
+  "plazo": 3,
+  "previsto": 1.0532832538941994,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 245.38666666666657,
+  "desde": "2026-11",
+  "habitual": 2.1705594467428035,
+  "id": "trigo:espana",
+  "noticias": {
+   "alza": 18,
+   "baja": 11,
+   "importantes": 20,
+   "noticias": 122
+  },
+  "plazo": 12,
+  "previsto": 2.0492950269259014,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2.852301866666666,
+  "desde": "2026-11",
+  "habitual": 0.1844826521157028,
+  "id": "aove:espana",
+  "noticias": {
+   "alza": 5,
+   "baja": 3,
+   "importantes": 7,
+   "noticias": 40
+  },
+  "plazo": 3,
+  "previsto": 0.001086612270873033,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2.852301866666666,
+  "desde": "2026-11",
+  "habitual": 0.8748405600663922,
+  "id": "aove:espana",
+  "noticias": {
+   "alza": 5,
+   "baja": 3,
+   "importantes": 7,
+   "noticias": 40
+  },
+  "plazo": 12,
+  "previsto": 3.3059959773953373,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1.334092,
+  "desde": "2026-11",
+  "habitual": -0.14628461859204078,
+  "id": "girasol:espana",
+  "noticias": {
+   "alza": 1,
+   "baja": 0,
+   "importantes": 1,
+   "noticias": 7
+  },
+  "plazo": 3,
+  "previsto": 2.293690847048002,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1.334092,
+  "desde": "2026-11",
+  "habitual": 3.4476369565861864,
+  "id": "girasol:espana",
+  "noticias": {
+   "alza": 1,
+   "baja": 0,
+   "importantes": 1,
+   "noticias": 7
+  },
+  "plazo": 12,
+  "previsto": 2.8398478302861907,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 0.2518,
+  "desde": "2026-11",
+  "habitual": 2.249164068795073,
+  "id": "naranja:espana",
+  "noticias": {
+   "alza": 0,
+   "baja": 1,
+   "importantes": 3,
+   "noticias": 12
+  },
+  "plazo": 3,
+  "previsto": 6.811697068060196,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 0.2518,
+  "desde": "2026-11",
+  "habitual": 2.054650723216489,
+  "id": "naranja:espana",
+  "noticias": {
+   "alza": 0,
+   "baja": 1,
+   "importantes": 3,
+   "noticias": 12
+  },
+  "plazo": 12,
+  "previsto": 5.3471427806817795,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1.1537,
+  "desde": "2026-11",
+  "habitual": 0.6586484541373228,
+  "id": "platano:espana",
+  "noticias": {
+   "alza": 2,
+   "baja": 1,
+   "importantes": 2,
+   "noticias": 5
+  },
+  "plazo": 3,
+  "previsto": -19.032632896294455,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1.1537,
+  "desde": "2026-11",
+  "habitual": 1.7045822407872224,
+  "id": "platano:espana",
+  "noticias": {
+   "alza": 2,
+   "baja": 1,
+   "importantes": 2,
+   "noticias": 5
+  },
+  "plazo": 12,
+  "previsto": -10.056756779357755,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 0.3838740438655224,
+  "desde": "2026-10",
+  "habitual": 0.8783049837736367,
+  "id": "futuros:azucar:global",
+  "noticias": null,
+  "plazo": 3,
+  "previsto": -3.2154340836012985,
+  "real": null,
+  "vence": "2027-01"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 250.31333333333333,
+  "desde": "2026-11",
+  "habitual": 0.9207694115030307,
+  "id": "maiz:espana",
+  "noticias": {
+   "alza": 13,
+   "baja": 3,
+   "importantes": 9,
+   "noticias": 85
+  },
+  "plazo": 3,
+  "previsto": 1.13705682489178,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 250.31333333333333,
+  "desde": "2026-11",
+  "habitual": 2.2784461447366677,
+  "id": "maiz:espana",
+  "noticias": {
+   "alza": 13,
+   "baja": 3,
+   "importantes": 9,
+   "noticias": 85
+  },
+  "plazo": 12,
+  "previsto": 2.032225497040163,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 233.7533333333333,
+  "desde": "2026-11",
+  "habitual": 0.8325247703877992,
+  "id": "cebada:espana",
+  "noticias": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 4
+  },
+  "plazo": 3,
+  "previsto": 1.264649608887991,
+  "real": null,
+  "vence": "2027-02"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 233.7533333333333,
+  "desde": "2026-11",
+  "habitual": 2.2883340839934263,
+  "id": "cebada:espana",
+  "noticias": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 4
+  },
+  "plazo": 12,
+  "previsto": 3.1056870502369494,
+  "real": null,
+  "vence": "2027-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 767.3999999999996,
+  "desde": "2026-08",
+  "habitual": 1.3638101081485887,
+  "id": "urea:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 3,
+  "previsto": 2.2286101061567365,
+  "real": null,
+  "vence": "2026-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 767.3999999999996,
+  "desde": "2026-08",
+  "habitual": 4.65078115991473,
+  "id": "urea:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 12,
+  "previsto": 0.8070989228653014,
+  "real": null,
+  "vence": "2027-08"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 445.2999999999999,
+  "desde": "2026-08",
+  "habitual": 1.0206344885685947,
+  "id": "nitrato:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 3,
+  "previsto": 1.843807516665441,
+  "real": null,
+  "vence": "2026-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 445.2999999999999,
+  "desde": "2026-08",
+  "habitual": 3.8068385164522933,
+  "id": "nitrato:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 12,
+  "previsto": 2.915126276748259,
+  "real": null,
+  "vence": "2027-08"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 925.4000000000004,
+  "desde": "2026-08",
+  "habitual": 1.4583249795536712,
+  "id": "fosfatos:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 3,
+  "previsto": 1.0608593585829995,
+  "real": null,
+  "vence": "2026-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 925.4000000000004,
+  "desde": "2026-08",
+  "habitual": 5.686613122981243,
+  "id": "fosfatos:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 12,
+  "previsto": 4.819569510726351,
+  "real": null,
+  "vence": "2027-08"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 494.50000000000017,
+  "desde": "2026-08",
+  "habitual": 0.3457382234715478,
+  "id": "potasa:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 3,
+  "previsto": 0.5806390284244012,
+  "real": null,
+  "vence": "2026-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 494.50000000000017,
+  "desde": "2026-08",
+  "habitual": 1.7481426425695723,
+  "id": "potasa:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 12,
+  "previsto": 3.214550666933147,
+  "real": null,
+  "vence": "2027-08"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 656.2,
+  "desde": "2026-08",
+  "habitual": 1.316073641534632,
+  "id": "complejo:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 3,
+  "previsto": 1.6341130198044729,
+  "real": null,
+  "vence": "2026-11"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 656.2,
+  "desde": "2026-08",
+  "habitual": 5.072058308092764,
+  "id": "complejo:espana",
+  "noticias": {
+   "alza": 3,
+   "baja": 2,
+   "importantes": 4,
+   "noticias": 46
+  },
+  "plazo": 12,
+  "previsto": 4.710037944399392,
+  "real": null,
+  "vence": "2027-08"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2561.5232421516444,
+  "desde": "2026-12",
+  "habitual": 0.8235651582080061,
+  "id": "aluminio:global",
+  "noticias": {
+   "alza": 9,
+   "baja": 12,
+   "importantes": 19,
+   "noticias": 48
+  },
+  "plazo": 3,
+  "previsto": 0.5902721285845125,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2561.5232421516444,
+  "desde": "2026-12",
+  "habitual": 2.977715183558427,
+  "id": "aluminio:global",
+  "noticias": {
+   "alza": 9,
+   "baja": 12,
+   "importantes": 19,
+   "noticias": 48
+  },
+  "plazo": 12,
+  "previsto": 1.355163486711275,
+  "real": null,
+  "vence": "2027-12"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 2561.5232421516444,
+  "desde": "2026-12",
+  "habitual": 0.8235651582080061,
+  "id": "futuros:aluminio:global",
+  "noticias": null,
+  "plazo": 3,
+  "previsto": -1.5263157894736867,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 11183.033099504319,
+  "desde": "2026-12",
+  "habitual": 2.04918418885931,
+  "id": "cobre_industrial:global",
+  "noticias": {
+   "alza": 75,
+   "baja": 62,
+   "importantes": 51,
+   "noticias": 325
+  },
+  "plazo": 3,
+  "previsto": 2.176088747531102,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 11183.033099504319,
+  "desde": "2026-12",
+  "habitual": 7.967179035033767,
+  "id": "cobre_industrial:global",
+  "noticias": {
+   "alza": 75,
+   "baja": 62,
+   "importantes": 51,
+   "noticias": 325
+  },
+  "plazo": 12,
+  "previsto": 7.113549945113129,
+  "real": null,
+  "vence": "2027-12"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 11183.033099504319,
+  "desde": "2026-12",
+  "habitual": 2.04918418885931,
+  "id": "futuros:cobre_industrial:global",
+  "noticias": null,
+  "plazo": 3,
+  "previsto": 2.9476584022038566,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 11183.033099504319,
+  "desde": "2026-12",
+  "habitual": 7.967179035033767,
+  "id": "futuros:cobre_industrial:global",
+  "noticias": null,
+  "plazo": 12,
+  "previsto": 6.776859504132227,
+  "real": null,
+  "vence": "2027-12"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 3295.093629520837,
+  "desde": "2026-12",
+  "habitual": 1.1990647137633426,
+  "id": "zinc:global",
+  "noticias": {
+   "alza": 16,
+   "baja": 7,
+   "importantes": 16,
+   "noticias": 71
+  },
+  "plazo": 3,
+  "previsto": 1.3752920524287893,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 3295.093629520837,
+  "desde": "2026-12",
+  "habitual": 4.237492852524571,
+  "id": "zinc:global",
+  "noticias": {
+   "alza": 16,
+   "baja": 7,
+   "importantes": 16,
+   "noticias": 71
+  },
+  "plazo": 12,
+  "previsto": 4.830418209511866,
+  "real": null,
+  "vence": "2027-12"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 14576.59752157151,
+  "desde": "2026-12",
+  "habitual": 1.1237494850075302,
+  "id": "niquel:global",
+  "noticias": {
+   "alza": 16,
+   "baja": 7,
+   "importantes": 16,
+   "noticias": 71
+  },
+  "plazo": 3,
+  "previsto": 1.7661419651099353,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 14576.59752157151,
+  "desde": "2026-12",
+  "habitual": 3.707609609816842,
+  "id": "niquel:global",
+  "noticias": {
+   "alza": 16,
+   "baja": 7,
+   "importantes": 16,
+   "noticias": 71
+  },
+  "plazo": 12,
+  "previsto": 4.27125959793464,
+  "real": null,
+  "vence": "2027-12"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1700.752707912613,
+  "desde": "2026-12",
+  "habitual": 1.1963284862561263,
+  "id": "plomo:global",
+  "noticias": {
+   "alza": 16,
+   "baja": 7,
+   "importantes": 16,
+   "noticias": 71
+  },
+  "plazo": 3,
+  "previsto": 1.4798996173121859,
+  "real": null,
+  "vence": "2027-03"
+ },
+ {
+  "apuntada": "2026-12-01",
+  "base": 1700.752707912613,
+  "desde": "2026-12",
+  "habitual": 4.765810481347366,
+  "id": "plomo:global",
+  "noticias": {
+   "alza": 16,
+   "baja": 7,
+   "importantes": 16,
+   "noticias": 71
+  },
+  "plazo": 12,
+  "previsto": 6.9076793858449115,
+  "real": null,
+  "vence": "2027-12"
  }
 ]

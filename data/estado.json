@@ -1,29 +1,30 @@
 {
- "apoyo_boletin_dia": "2026-11-30",
+ "apoyo_boletin_dia": "2026-12-01",
  "apoyo_eurostat_dia": "2026-11-11",
- "apoyo_fred_dia": "2026-11-30",
- "apoyo_mapa_dia": "2026-11-30",
- "apoyo_mibgas_dia": "2026-11-30",
- "apoyo_pagados_dia": "2026-11-30",
- "apoyo_panel_dia": "2026-11-30",
- "apoyo_percibidos_mes": "2026-11",
- "apoyo_ree": "2026-11-30/1",
- "cadena_mes": "2026-11/v8",
+ "apoyo_fred_dia": "2026-12-01",
+ "apoyo_mapa_dia": "2026-12-01",
+ "apoyo_mibgas_dia": "2026-12-01",
+ "apoyo_pagados_dia": "2026-12-01",
+ "apoyo_panel_dia": "2026-12-01",
+ "apoyo_percibidos_mes": "2026-12",
+ "apoyo_ree": "2026-12-01/0",
+ "cadena_mes": "2026-12/v8",
  "calendario_semana": "2026-49",
- "cftc_dia": "2026-11-30",
+ "cftc_dia": "2026-12-01",
  "consultas": {
   "metalcharts": {
-   "2026-11": 77
+   "2026-11": 77,
+   "2026-12": 1
   }
  },
  "consultas_dia": {
   "newsdata": {
-   "2026-11-28": 72,
    "2026-11-29": 48,
-   "2026-11-30": 8
+   "2026-11-30": 8,
+   "2026-12-01": 4
   }
  },
- "fred_dia": "2026-11-30",
+ "fred_dia": "2026-12-01",
  "fuentes": {
   "BCE (calendario)": {
    "fallos_seguidos": 0,
@@ -32,400 +33,400 @@
   "BCE (tipo de cambio)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-23T15:28:29Z",
-   "ultimo_ok": "2026-11-30T15:43:49Z"
+   "ultimo_ok": "2026-12-01T07:02:12Z"
   },
   "Banco Mundial": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:32:41Z"
+   "ultimo_ok": "2026-12-01T07:02:11Z"
   },
   "Banco Mundial (materias de apoyo)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:32:41Z"
+   "ultimo_ok": "2026-12-01T07:02:11Z"
   },
   "CFTC": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:33:02Z"
+   "ultimo_ok": "2026-12-01T07:02:25Z"
   },
   "Cadena de costes (cálculo y previsiones)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-10T18:51:35Z"
+   "ultimo_ok": "2026-12-01T07:08:53Z"
   },
   "Comisión Europea (Oil Bulletin)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:33:03Z"
+   "ultimo_ok": "2026-12-01T07:02:28Z"
   },
   "Comisión Europea (Oil Bulletin, cadena)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-10T18:50:45Z"
+   "ultimo_ok": "2026-12-01T07:08:04Z"
   },
   "Eurostat (cadena de costes)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-10T18:50:42Z"
+   "ultimo_ok": "2026-12-01T07:08:01Z"
   },
   "Eurostat (precios industriales)": {
-   "fallos_seguidos": 297,
+   "fallos_seguidos": 298,
    "ultimo_error": "Eurostat no trae datos de EU27_2020|D351",
-   "ultimo_fallo": "2026-11-30T15:43:50Z",
+   "ultimo_fallo": "2026-12-01T07:02:48Z",
    "ultimo_ok": "2026-11-11T01:27:37Z"
   },
   "FRED": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:32:42Z"
+   "ultimo_ok": "2026-12-01T07:02:12Z"
   },
   "FRED (materias de apoyo)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:33:29Z"
+   "ultimo_ok": "2026-12-01T07:02:52Z"
   },
   "Futuros (Yahoo Finance)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:36:00Z"
+   "ultimo_ok": "2026-12-01T07:07:58Z"
   },
   "Historial de previsiones": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:36:00Z"
+   "ultimo_ok": "2026-12-01T07:11:25Z"
   },
   "INE (IPC)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:34:09Z"
+   "ultimo_ok": "2026-12-01T07:03:17Z"
   },
   "MAPA (panel de consumo)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:33:20Z"
+   "ultimo_ok": "2026-12-01T07:02:38Z"
   },
   "MAPA (precios pagados)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-06T14:47:30Z",
-   "ultimo_ok": "2026-11-30T03:33:26Z"
+   "ultimo_ok": "2026-12-01T07:02:43Z"
   },
   "MAPA (precios percibidos)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-10T22:09:51Z"
+   "ultimo_ok": "2026-12-01T07:02:48Z"
   },
   "MAPA (precios semanales)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:33:06Z"
+   "ultimo_ok": "2026-12-01T07:02:29Z"
   },
   "MIBGAS (gas)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T03:33:37Z"
+   "ultimo_ok": "2026-12-01T07:02:56Z"
   },
   "MetalCharts": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-27T22:18:07Z"
+   "ultimo_ok": "2026-12-01T07:02:25Z"
   },
   "NewsData.io": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:23Z"
+   "ultimo_ok": "2026-12-01T07:03:38Z"
   },
   "Novedades y resumen semanal": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:46:52Z"
+   "ultimo_ok": "2026-12-01T07:11:25Z"
   },
   "Previsiones de metales (FRED)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-10T22:12:39Z"
+   "ultimo_ok": "2026-12-01T07:11:25Z"
   },
   "Prueba histórica (FRED y CFTC)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-06T19:17:16Z"
+   "ultimo_ok": "2026-12-01T07:07:53Z"
   },
   "RSS 3tres3 (porcino)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:07Z"
+   "ultimo_ok": "2026-12-01T07:03:26Z"
   },
   "RSS Agroinformación": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:06Z"
+   "ultimo_ok": "2026-12-01T07:03:25Z"
   },
   "RSS Agropopular": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-28T03:15:14Z",
-   "ultimo_ok": "2026-11-30T15:44:06Z"
+   "ultimo_ok": "2026-12-01T07:03:25Z"
   },
   "RSS Banco Central Europeo": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:54Z"
+   "ultimo_ok": "2026-12-01T07:03:17Z"
   },
   "RSS Banco de Inglaterra": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:55Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS Bloomberg - Industrias": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-23T22:12:42Z",
-   "ultimo_ok": "2026-11-30T15:43:56Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS Bloomberg - Mercados": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-23T22:12:17Z",
-   "ultimo_ok": "2026-11-30T15:43:56Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS Bloomberg Línea - Mercados": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:56Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS CNBC - Energía": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:02Z"
+   "ultimo_ok": "2026-12-01T07:03:22Z"
   },
   "RSS CNBC - Materias primas": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:01Z"
+   "ultimo_ok": "2026-12-01T07:03:22Z"
   },
   "RSS Cinco Días - Mercados": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-06T00:31:02Z",
-   "ultimo_ok": "2026-11-30T15:43:59Z"
+   "ultimo_ok": "2026-12-01T07:03:21Z"
   },
   "RSS Dairy Reporter": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:10Z"
+   "ultimo_ok": "2026-12-01T07:03:28Z"
   },
   "RSS EFEAgro": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:05Z"
+   "ultimo_ok": "2026-12-01T07:03:25Z"
   },
   "RSS EIA (Agencia de energía de EE. UU.)": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:02Z"
+   "ultimo_ok": "2026-12-01T07:03:22Z"
   },
   "RSS El Periódico de la Energía": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:04Z"
+   "ultimo_ok": "2026-12-01T07:03:23Z"
   },
   "RSS Europa Press - Economía": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:05Z"
+   "ultimo_ok": "2026-12-01T07:03:25Z"
   },
   "RSS Expansión - Economía": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:04Z"
+   "ultimo_ok": "2026-12-01T07:03:24Z"
   },
   "RSS Expansión - Energía": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:04Z"
+   "ultimo_ok": "2026-12-01T07:03:24Z"
   },
   "RSS Expansión - Mercados": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:58Z"
+   "ultimo_ok": "2026-12-01T07:03:20Z"
   },
   "RSS Farm Progress": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:13Z"
+   "ultimo_ok": "2026-12-01T07:03:28Z"
   },
   "RSS Feed Navigator": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-28T21:07:56Z",
-   "ultimo_ok": "2026-11-30T15:44:10Z"
+   "ultimo_ok": "2026-12-01T07:03:28Z"
   },
   "RSS Financial Times - Agrícolas": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:00Z"
+   "ultimo_ok": "2026-12-01T07:03:21Z"
   },
   "RSS Financial Times - Energía": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-18T03:12:10Z",
-   "ultimo_ok": "2026-11-30T15:44:00Z"
+   "ultimo_ok": "2026-12-01T07:03:21Z"
   },
   "RSS Financial Times - Materias primas": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-18T03:11:40Z",
-   "ultimo_ok": "2026-11-30T15:43:55Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS Financial Times - Metales industriales": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:01Z"
+   "ultimo_ok": "2026-12-01T07:03:21Z"
   },
   "RSS Financial Times - Oro": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:01Z"
+   "ultimo_ok": "2026-12-01T07:03:22Z"
   },
   "RSS Financial Times - Petróleo": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:00Z"
+   "ultimo_ok": "2026-12-01T07:03:21Z"
   },
   "RSS FreshPlaza España": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:08Z"
+   "ultimo_ok": "2026-12-01T07:03:27Z"
   },
   "RSS GMK Center (acero)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-22T09:07:17Z",
-   "ultimo_ok": "2026-11-30T15:44:14Z"
+   "ultimo_ok": "2026-12-01T07:03:30Z"
   },
   "RSS GoldSeek News": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-05T23:39:59Z",
-   "ultimo_ok": "2026-11-30T15:43:58Z"
+   "ultimo_ok": "2026-12-01T07:03:20Z"
   },
   "RSS Google Noticias - abonos y cereales": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:51Z",
-   "ultimo_ok": "2026-11-30T15:44:18Z"
+   "ultimo_ok": "2026-12-01T07:03:34Z"
   },
   "RSS Google Noticias - aceite y frutas": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:04Z",
-   "ultimo_ok": "2026-11-30T15:44:19Z"
+   "ultimo_ok": "2026-12-01T07:03:35Z"
   },
   "RSS Google Noticias - alimentos en España": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:12Z",
-   "ultimo_ok": "2026-11-30T15:44:16Z"
+   "ultimo_ok": "2026-12-01T07:03:32Z"
   },
   "RSS Google Noticias - carne, leche y huevos": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:59Z",
-   "ultimo_ok": "2026-11-30T15:44:18Z"
+   "ultimo_ok": "2026-12-01T07:03:34Z"
   },
   "RSS Google Noticias - cobre (inglés)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:03Z",
-   "ultimo_ok": "2026-11-30T15:44:15Z"
+   "ultimo_ok": "2026-12-01T07:03:32Z"
   },
   "RSS Google Noticias - construcción": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:22Z",
-   "ultimo_ok": "2026-11-30T15:44:20Z"
+   "ultimo_ok": "2026-12-01T07:03:36Z"
   },
   "RSS Google Noticias - construcción y materiales": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:19Z",
-   "ultimo_ok": "2026-11-30T15:44:16Z"
+   "ultimo_ok": "2026-12-01T07:03:33Z"
   },
   "RSS Google Noticias - crops and fertilizer": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:51Z",
-   "ultimo_ok": "2026-11-30T15:44:22Z"
+   "ultimo_ok": "2026-12-01T07:03:37Z"
   },
   "RSS Google Noticias - electricidad": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:42Z",
-   "ultimo_ok": "2026-11-30T15:44:18Z"
+   "ultimo_ok": "2026-12-01T07:03:34Z"
   },
   "RSS Google Noticias - gold and silver": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:30Z",
-   "ultimo_ok": "2026-11-30T15:44:20Z"
+   "ultimo_ok": "2026-12-01T07:03:36Z"
   },
   "RSS Google Noticias - metales industriales": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:14Z",
-   "ultimo_ok": "2026-11-30T15:44:20Z"
+   "ultimo_ok": "2026-12-01T07:03:35Z"
   },
   "RSS Google Noticias - metals": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:45Z",
-   "ultimo_ok": "2026-11-30T15:44:21Z"
+   "ultimo_ok": "2026-12-01T07:03:37Z"
   },
   "RSS Google Noticias - oil and gas": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:09:36Z",
-   "ultimo_ok": "2026-11-30T15:44:21Z"
+   "ultimo_ok": "2026-12-01T07:03:36Z"
   },
   "RSS Google Noticias - oro y plata": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:28Z",
-   "ultimo_ok": "2026-11-30T15:44:17Z"
+   "ultimo_ok": "2026-12-01T07:03:33Z"
   },
   "RSS Google Noticias - petróleo y gas": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:08:34Z",
-   "ultimo_ok": "2026-11-30T15:44:17Z"
+   "ultimo_ok": "2026-12-01T07:03:34Z"
   },
   "RSS Google Noticias - plata (inglés)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:07:55Z",
-   "ultimo_ok": "2026-11-30T15:44:15Z"
+   "ultimo_ok": "2026-12-01T07:03:32Z"
   },
   "RSS Google Noticias - platino y paladio": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T12:07:46Z",
-   "ultimo_ok": "2026-11-30T15:44:15Z"
+   "ultimo_ok": "2026-12-01T07:03:31Z"
   },
   "RSS Google Noticias - platino y paladio (inglés)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-29T21:51:20Z",
-   "ultimo_ok": "2026-11-30T15:44:15Z"
+   "ultimo_ok": "2026-12-01T07:03:31Z"
   },
   "RSS Hellenic Shipping News": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-17T22:14:59Z",
-   "ultimo_ok": "2026-11-30T15:44:14Z"
+   "ultimo_ok": "2026-12-01T07:03:30Z"
   },
   "RSS Investing.com - Análisis de materias primas": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:58Z"
+   "ultimo_ok": "2026-12-01T07:03:20Z"
   },
   "RSS Investing.com - Economía": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:05Z"
+   "ultimo_ok": "2026-12-01T07:03:25Z"
   },
   "RSS Investing.com - Materias primas": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:56Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS Investing.com España - Economía": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-16T23:05:03Z",
-   "ultimo_ok": "2026-11-30T15:44:05Z"
+   "ultimo_ok": "2026-12-01T07:03:25Z"
   },
   "RSS Investing.com España - Materias primas": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:56Z"
+   "ultimo_ok": "2026-12-01T07:03:18Z"
   },
   "RSS Mining Technology": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:58Z"
+   "ultimo_ok": "2026-12-01T07:03:20Z"
   },
   "RSS Mining Weekly": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-27T14:30:14Z",
-   "ultimo_ok": "2026-11-30T15:44:13Z"
+   "ultimo_ok": "2026-12-01T07:03:29Z"
   },
   "RSS Natural Gas Intelligence": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:03Z"
+   "ultimo_ok": "2026-12-01T07:03:23Z"
   },
   "RSS OilPrice.com": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:02Z"
+   "ultimo_ok": "2026-12-01T07:03:22Z"
   },
   "RSS Recycling Today": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:14Z"
+   "ultimo_ok": "2026-12-01T07:03:31Z"
   },
   "RSS Reserva Federal": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-18T15:17:09Z",
-   "ultimo_ok": "2026-11-30T15:43:54Z"
+   "ultimo_ok": "2026-12-01T07:03:17Z"
   },
   "RSS Rigzone": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-22T16:03:09Z",
-   "ultimo_ok": "2026-11-30T15:44:03Z"
+   "ultimo_ok": "2026-12-01T07:03:22Z"
   },
   "RSS Silver Institute": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:43:57Z"
+   "ultimo_ok": "2026-12-01T07:03:20Z"
   },
   "RSS The Northern Miner": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-21T21:59:41Z",
-   "ultimo_ok": "2026-11-30T15:43:58Z"
+   "ultimo_ok": "2026-12-01T07:03:20Z"
   },
   "RSS Valencia Fruits": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:08Z"
+   "ultimo_ok": "2026-12-01T07:03:27Z"
   },
   "RSS World-Grain": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:44:08Z"
+   "ultimo_ok": "2026-12-01T07:03:27Z"
   },
   "Red Eléctrica (electricidad)": {
    "fallos_seguidos": 0,
    "ultimo_fallo": "2026-11-15T13:17:36Z",
-   "ultimo_ok": "2026-11-30T15:43:54Z"
+   "ultimo_ok": "2026-12-01T07:02:55Z"
   },
   "Reserva Federal (calendario)": {
    "fallos_seguidos": 0,
@@ -433,11 +434,11 @@
   },
   "Traductor de titulares": {
    "fallos_seguidos": 0,
-   "ultimo_ok": "2026-11-30T15:46:32Z"
+   "ultimo_ok": "2026-12-01T07:06:35Z"
   }
  },
- "futuros_dia": "2026-11-30",
- "ipc_dia": "2026-11-30",
+ "futuros_dia": "2026-12-01",
+ "ipc_dia": "2026-12-01",
  "metalcharts_simbolos": [
   "ALI",
   "CO",
@@ -453,11 +454,11 @@
   "XPT",
   "ZN"
  ],
- "pink_dia": "2026-11-30",
- "precios_ultima_consulta": "2026-11-27T22:18:07Z",
- "prevision_mes": "2026-11/v7",
- "prueba_mes": "2026-11/v4",
+ "pink_dia": "2026-12-01",
+ "precios_ultima_consulta": "2026-12-01T07:02:25Z",
+ "prevision_mes": "2026-12/v7",
+ "prueba_mes": "2026-12/v4",
  "resumen_semana": "2026-49",
- "revision_dia": "2026-11-30",
- "ultima_ejecucion": "2026-11-30T15:46:52Z"
+ "revision_dia": "2026-12-01",
+ "ultima_ejecucion": "2026-12-01T07:11:25Z"
 }

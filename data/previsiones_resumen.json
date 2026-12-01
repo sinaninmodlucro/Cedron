@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T03:36:00Z",
+ "actualizado": "2026-12-01T07:11:25Z",
  "calendario": [
   [
    "2026-12",
@@ -7,14 +7,22 @@
   ],
   [
    "2027-01",
-   52
+   53
   ],
   [
    "2027-02",
-   20
+   32
+  ],
+  [
+   "2027-03",
+   8
   ],
   [
    "2027-07",
+   10
+  ],
+  [
+   "2027-08",
    10
   ],
   [
@@ -27,18 +35,22 @@
   ],
   [
    "2027-11",
-   19
+   31
+  ],
+  [
+   "2027-12",
+   7
   ]
  ],
  "grupos": {
   "apoyo": {
    "futuros": {
-    "a_tiempo": 26,
-    "apuntadas": 26,
+    "a_tiempo": 30,
+    "apuntadas": 30,
     "atrasadas": {
      "n": 0
     },
-    "pendientes": 26,
+    "pendientes": 30,
     "plazos": {
      "12": {
       "n": 0
@@ -49,12 +61,12 @@
     }
    },
    "nuestras": {
-    "a_tiempo": 123,
-    "apuntadas": 128,
+    "a_tiempo": 164,
+    "apuntadas": 174,
     "atrasadas": {
      "n": 0
     },
-    "pendientes": 123,
+    "pendientes": 164,
     "plazos": {
      "12": {
       "n": 0
@@ -67,12 +79,12 @@
   },
   "cadena": {
    "nuestras": {
-    "a_tiempo": 97,
-    "apuntadas": 102,
+    "a_tiempo": 102,
+    "apuntadas": 112,
     "atrasadas": {
      "n": 0
     },
-    "pendientes": 97,
+    "pendientes": 102,
     "plazos": {
      "12": {
       "n": 0
