@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T07:11:25Z",
+ "actualizado": "2026-12-02T04:43:49Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -3402,6 +3402,114 @@
    "nombre": "Plomo",
    "tipo": "tendencia",
    "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "EE. UU.",
+   "anterior": "2026-11-23",
+   "cambio_pct": -3.483555236485092,
+   "clave": "apoyo:diesel:global",
+   "dato": "2026-11-30",
+   "diaria": false,
+   "enlace": "materias/diesel.html",
+   "fecha": "2026-12-02",
+   "materia": "diesel",
+   "nombre": "Diésel (gasóleo A)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/galón",
+   "valor": 5.024784284927484
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-30",
+   "cambio_pct": 0.7550335570469802,
+   "clave": "apoyo:gas:espana",
+   "dato": "2026-12-01",
+   "diaria": true,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-12-02",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 84.07
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-01",
+   "cambio_pct": -1.6725383124889914,
+   "clave": "apoyo:electricidad:espana",
+   "dato": "2026-12-02",
+   "diaria": true,
+   "enlace": "materias/electricidad.html",
+   "fecha": "2026-12-02",
+   "materia": "electricidad",
+   "nombre": "Electricidad",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 223.282
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-09",
+   "cambio_pct": -10.440206704599774,
+   "clave": "apoyo:cerdo:global",
+   "dato": "2026-10",
+   "diaria": false,
+   "enlace": "materias/cerdo.html",
+   "fecha": "2026-12-02",
+   "materia": "cerdo",
+   "nombre": "Cerdo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 1.4284111600922613
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-09",
+   "cambio_pct": 1.8152274524874112,
+   "clave": "apoyo:aove:global",
+   "dato": "2026-10",
+   "diaria": false,
+   "enlace": "materias/aove.html",
+   "fecha": "2026-12-02",
+   "materia": "aove",
+   "nombre": "Aceite de oliva virgen extra",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/litro",
+   "valor": 5.026361615893847
+  },
+  {
+   "ahora": "alza",
+   "ambito": "Global",
+   "antes": "mixta",
+   "clave": "apoyo:aove:global",
+   "enlace": "materias/aove.html",
+   "fecha": "2026-12-02",
+   "materia": "aove",
+   "nombre": "Aceite de oliva virgen extra",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-09",
+   "cambio_pct": 2.782072351735776,
+   "clave": "apoyo:madera:global",
+   "dato": "2026-10",
+   "diaria": false,
+   "enlace": "materias/madera.html",
+   "fecha": "2026-12-02",
+   "materia": "madera",
+   "nombre": "Madera aserrada",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 267.3739462819811
   }
  ],
  "medidas": [
@@ -3501,11 +3609,11 @@
     ],
     [
      "2026-12-01",
-     2561.5232421516434
+     2558.4701751168973
     ]
    ],
    "tendencia": "mixta",
-   "valor": 2561.5232421516434
+   "valor": 2558.4701751168973
   },
   "apoyo:aove:espana": {
    "fecha": "2026-11-16",
@@ -3513,9 +3621,9 @@
    "valor": 2.8795376
   },
   "apoyo:aove:global": {
-   "fecha": "2026-09",
-   "tendencia": "mixta",
-   "valor": 4.936748403611261
+   "fecha": "2026-10",
+   "tendencia": "alza",
+   "valor": 5.026361615893847
   },
   "apoyo:arroz:espana": {
    "fecha": "2026-11-16",
@@ -3634,9 +3742,9 @@
    "valor": 1.463
   },
   "apoyo:cerdo:global": {
-   "fecha": "2026-09",
+   "fecha": "2026-10",
    "tendencia": "baja",
-   "valor": 1.5949245833795647
+   "valor": 1.4284111600922613
   },
   "apoyo:cobre_industrial:espana": {
    "fecha": "2026-09",
@@ -3716,11 +3824,11 @@
     ],
     [
      "2026-12-01",
-     11183.033099504317
+     11169.704097001926
     ]
    ],
    "tendencia": "mixta",
-   "valor": 11183.033099504317
+   "valor": 11169.704097001926
   },
   "apoyo:complejo:espana": {
    "fecha": "2026-08",
@@ -3738,12 +3846,12 @@
    "valor": 2.000240660873459
   },
   "apoyo:diesel:global": {
-   "fecha": "2026-11-23",
+   "fecha": "2026-11-30",
    "tendencia": "mixta",
-   "valor": 5.206143157509827
+   "valor": 5.024784284927484
   },
   "apoyo:electricidad:espana": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "info": {
     "ambito": "España",
     "enlace": "materias/electricidad.html",
@@ -3835,10 +3943,14 @@
     [
      "2026-12-01",
      227.08
+    ],
+    [
+     "2026-12-02",
+     223.282
     ]
    ],
    "tendencia": "alza",
-   "valor": 227.08
+   "valor": 223.282
   },
   "apoyo:estano:global": {
    "fecha": "2026-10",
@@ -3866,7 +3978,7 @@
    "valor": 716.9517316939559
   },
   "apoyo:gas:espana": {
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-01",
    "info": {
     "ambito": "España",
     "enlace": "materias/gas.html",
@@ -3962,10 +4074,14 @@
     [
      "2026-11-30",
      83.44
+    ],
+    [
+     "2026-12-01",
+     84.07
     ]
    ],
    "tendencia": "mixta",
-   "valor": 83.44
+   "valor": 84.07
   },
   "apoyo:gas:europa": {
    "fecha": "2026-10",
@@ -4064,9 +4180,9 @@
    "valor": 335.6681987836577
   },
   "apoyo:madera:global": {
-   "fecha": "2026-09",
+   "fecha": "2026-10",
    "tendencia": "alza",
-   "valor": 260.73308872403675
+   "valor": 267.3739462819811
   },
   "apoyo:maiz:espana": {
    "fecha": "2026-11-16",
@@ -4161,11 +4277,11 @@
     ],
     [
      "2026-12-01",
-     14576.597521571508
+     14559.223746218024
     ]
    ],
    "tendencia": "alza",
-   "valor": 14576.597521571508
+   "valor": 14559.223746218024
   },
   "apoyo:nitrato:espana": {
    "fecha": "2026-08",
@@ -4255,11 +4371,11 @@
     ],
     [
      "2026-12-01",
-     1700.7527079126125
+     1698.7255890712386
     ]
    ],
    "tendencia": "alza",
-   "valor": 1700.7527079126125
+   "valor": 1698.7255890712386
   },
   "apoyo:pollo:espana": {
    "fecha": "2026-11-16",
@@ -4450,11 +4566,11 @@
     ],
     [
      "2026-12-01",
-     3295.0936295208376
+     3291.166223526176
     ]
    ],
    "tendencia": "mixta",
-   "valor": 3295.0936295208376
+   "valor": 3291.166223526176
   },
   "metal:cobre": {
    "fecha": "2026-12-01",
