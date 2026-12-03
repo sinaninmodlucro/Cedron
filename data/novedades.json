@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T04:43:49Z",
+ "actualizado": "2026-12-03T05:18:45Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -3510,6 +3510,586 @@
    "tipo_serie": "apoyo",
    "unidad": "€/tonelada",
    "valor": 267.3739462819811
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-23",
+   "cambio_pct": -3.3923463243680785,
+   "clave": "apoyo:diesel:espana",
+   "dato": "2026-11-30",
+   "diaria": false,
+   "enlace": "materias/diesel.html",
+   "fecha": "2026-12-03",
+   "materia": "diesel",
+   "nombre": "Diésel (gasóleo A)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/litro",
+   "valor": 1.731459843
+  },
+  {
+   "ambito": "Europa",
+   "anterior": "2026-11-23",
+   "cambio_pct": -2.2681424732776123,
+   "clave": "apoyo:diesel:europa",
+   "dato": "2026-11-30",
+   "diaria": false,
+   "enlace": "materias/diesel.html",
+   "fecha": "2026-12-03",
+   "materia": "diesel",
+   "nombre": "Diésel (gasóleo A)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/litro",
+   "valor": 1.9548723528764191
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-11-30",
+   "cambio_pct": -0.9756274101969664,
+   "clave": "apoyo:brent:global",
+   "dato": "2026-12-01",
+   "diaria": true,
+   "enlace": "materias/brent.html",
+   "fecha": "2026-12-03",
+   "materia": "brent",
+   "nombre": "Petróleo Brent",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/barril",
+   "valor": 90.1072705601907
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-11-30",
+   "cambio_pct": 4.647382935581357,
+   "clave": "apoyo:wti:global",
+   "dato": "2026-12-01",
+   "diaria": true,
+   "enlace": "materias/wti.html",
+   "fecha": "2026-12-03",
+   "materia": "wti",
+   "nombre": "Petróleo WTI",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/barril",
+   "valor": 79.50857247639131
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-01",
+   "cambio_pct": -0.42821458308552884,
+   "clave": "apoyo:gas:espana",
+   "dato": "2026-12-02",
+   "diaria": true,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-12-03",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 83.71
+  },
+  {
+   "ambito": "Europa",
+   "anterior": "2026-10",
+   "cambio_pct": 0.7861159336564727,
+   "clave": "apoyo:gas:europa",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-12-03",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MMBtu",
+   "valor": 25.64282455430544
+  },
+  {
+   "ambito": "EE. UU.",
+   "anterior": "2026-11-30",
+   "cambio_pct": 1.1695951401438087,
+   "clave": "apoyo:gas:global",
+   "dato": "2026-12-01",
+   "diaria": true,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-12-03",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MMBtu",
+   "valor": 2.878885119647933
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-02",
+   "cambio_pct": 5.0631040567533425,
+   "clave": "apoyo:electricidad:espana",
+   "dato": "2026-12-03",
+   "diaria": true,
+   "enlace": "materias/electricidad.html",
+   "fecha": "2026-12-03",
+   "materia": "electricidad",
+   "nombre": "Electricidad",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 234.587
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -2.6743290410421117,
+   "clave": "apoyo:carbon:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/carbon.html",
+   "fecha": "2026-12-03",
+   "materia": "carbon",
+   "nombre": "Carbón",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 132.32673650864703
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Global",
+   "antes": "alza",
+   "clave": "apoyo:carbon:global",
+   "enlace": "materias/carbon.html",
+   "fecha": "2026-12-03",
+   "materia": "carbon",
+   "nombre": "Carbón",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -7.005960177917514,
+   "clave": "apoyo:pollo:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/pollo.html",
+   "fecha": "2026-12-03",
+   "materia": "pollo",
+   "nombre": "Pollo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 1.527542245215939
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Global",
+   "antes": "alza",
+   "clave": "apoyo:pollo:global",
+   "enlace": "materias/pollo.html",
+   "fecha": "2026-12-03",
+   "materia": "pollo",
+   "nombre": "Pollo",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 4.064509479920231,
+   "clave": "apoyo:ternera:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/ternera.html",
+   "fecha": "2026-12-03",
+   "materia": "ternera",
+   "nombre": "Ternera",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 6.345175480127747
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -10.250241073657385,
+   "clave": "apoyo:trigo:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/trigo.html",
+   "fecha": "2026-12-03",
+   "materia": "trigo",
+   "nombre": "Trigo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 253.98779343531294
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 6.010122137422669,
+   "clave": "apoyo:arroz:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/arroz.html",
+   "fecha": "2026-12-03",
+   "materia": "arroz",
+   "nombre": "Arroz",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 462.78202931985845
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 3.729516051688253,
+   "clave": "apoyo:girasol:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/girasol.html",
+   "fecha": "2026-12-03",
+   "materia": "girasol",
+   "nombre": "Aceite de girasol",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/litro",
+   "valor": 1.2165744144206185
+  },
+  {
+   "ahora": "alza",
+   "ambito": "Global",
+   "antes": "mixta",
+   "clave": "apoyo:girasol:global",
+   "enlace": "materias/girasol.html",
+   "fecha": "2026-12-03",
+   "materia": "girasol",
+   "nombre": "Aceite de girasol",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -2.801969265250581,
+   "clave": "apoyo:naranja:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/naranja.html",
+   "fecha": "2026-12-03",
+   "materia": "naranja",
+   "nombre": "Naranja",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.650787228731051
+  },
+  {
+   "ambito": "Europa",
+   "anterior": "2026-10",
+   "cambio_pct": -0.5929231121880929,
+   "clave": "apoyo:platano:europa",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/platano.html",
+   "fecha": "2026-12-03",
+   "materia": "platano",
+   "nombre": "Plátano",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.9761808430965765
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Europa",
+   "antes": "alza",
+   "clave": "apoyo:platano:europa",
+   "enlace": "materias/platano.html",
+   "fecha": "2026-12-03",
+   "materia": "platano",
+   "nombre": "Plátano",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Europa",
+   "anterior": "2026-10",
+   "cambio_pct": -1.488482363429644,
+   "clave": "apoyo:azucar:europa",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/azucar.html",
+   "fecha": "2026-12-03",
+   "materia": "azucar",
+   "nombre": "Azúcar",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.3253936143655255
+  },
+  {
+   "ahora": "baja",
+   "ambito": "Europa",
+   "antes": "alza",
+   "clave": "apoyo:azucar:europa",
+   "enlace": "materias/azucar.html",
+   "fecha": "2026-12-03",
+   "materia": "azucar",
+   "nombre": "Azúcar",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -8.170465148855921,
+   "clave": "apoyo:azucar:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/azucar.html",
+   "fecha": "2026-12-03",
+   "materia": "azucar",
+   "nombre": "Azúcar",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.35250974889598596
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Global",
+   "antes": "alza",
+   "clave": "apoyo:azucar:global",
+   "enlace": "materias/azucar.html",
+   "fecha": "2026-12-03",
+   "materia": "azucar",
+   "nombre": "Azúcar",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -2.6585768004807497,
+   "clave": "apoyo:maiz:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/maiz.html",
+   "fecha": "2026-12-03",
+   "materia": "maiz",
+   "nombre": "Maíz",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 191.43990978505084
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 0.5774324655933416,
+   "clave": "apoyo:soja:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/soja.html",
+   "fecha": "2026-12-03",
+   "materia": "soja",
+   "nombre": "Soja (harina para pienso)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 406.74201795690686
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -3.5408056475248584,
+   "clave": "apoyo:cafe:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/cafe.html",
+   "fecha": "2026-12-03",
+   "materia": "cafe",
+   "nombre": "Café",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 6.372291614658208
+  },
+  {
+   "ahora": "baja",
+   "ambito": "Global",
+   "antes": "mixta",
+   "clave": "apoyo:cafe:global",
+   "enlace": "materias/cafe.html",
+   "fecha": "2026-12-03",
+   "materia": "cafe",
+   "nombre": "Café",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -5.97147026747068,
+   "clave": "apoyo:cacao:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/cacao.html",
+   "fecha": "2026-12-03",
+   "materia": "cacao",
+   "nombre": "Cacao",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 4.826671946421961
+  },
+  {
+   "ahora": "baja",
+   "ambito": "Global",
+   "antes": "mixta",
+   "clave": "apoyo:cacao:global",
+   "enlace": "materias/cacao.html",
+   "fecha": "2026-12-03",
+   "materia": "cacao",
+   "nombre": "Cacao",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 0.7417089386204889,
+   "clave": "apoyo:algodon:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/algodon.html",
+   "fecha": "2026-12-03",
+   "materia": "algodon",
+   "nombre": "Algodón",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 1.7987035905205437
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -0.1020239670631029,
+   "clave": "apoyo:urea:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/urea.html",
+   "fecha": "2026-12-03",
+   "materia": "urea",
+   "nombre": "Urea",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 374.56420498076045
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Global",
+   "antes": "alza",
+   "clave": "apoyo:urea:global",
+   "enlace": "materias/urea.html",
+   "fecha": "2026-12-03",
+   "materia": "urea",
+   "nombre": "Urea",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -1.6895151509805917,
+   "clave": "apoyo:fosfatos:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/fosfatos.html",
+   "fecha": "2026-12-03",
+   "materia": "fosfatos",
+   "nombre": "Fosfatos (DAP)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 704.8387235617688
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Global",
+   "antes": "alza",
+   "clave": "apoyo:fosfatos:global",
+   "enlace": "materias/fosfatos.html",
+   "fecha": "2026-12-03",
+   "materia": "fosfatos",
+   "nombre": "Fosfatos (DAP)",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 0.34167333718448933,
+   "clave": "apoyo:potasa:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/potasa.html",
+   "fecha": "2026-12-03",
+   "materia": "potasa",
+   "nombre": "Potasa (cloruro potásico)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 320.241548804738
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": -13.52912832210742,
+   "clave": "apoyo:estano:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/estano.html",
+   "fecha": "2026-12-03",
+   "materia": "estano",
+   "nombre": "Estaño",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 39906.81518847866
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-10",
+   "cambio_pct": 1.0249355792067982,
+   "clave": "apoyo:hierro:global",
+   "dato": "2026-11",
+   "diaria": false,
+   "enlace": "materias/hierro.html",
+   "fecha": "2026-12-03",
+   "materia": "hierro",
+   "nombre": "Mineral de hierro",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada seca",
+   "valor": 81.89072628199058
+  },
+  {
+   "ahora": "mixta",
+   "ambito": "Global",
+   "antes": "baja",
+   "clave": "apoyo:hierro:global",
+   "enlace": "materias/hierro.html",
+   "fecha": "2026-12-03",
+   "materia": "hierro",
+   "nombre": "Mineral de hierro",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
   }
  ],
  "medidas": [
@@ -3527,9 +4107,9 @@
    "valor": 105.3
   },
   "apoyo:algodon:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "mixta",
-   "valor": 1.7854606691419646
+   "valor": 1.7987035905205437
   },
   "apoyo:aluminio:espana": {
    "fecha": "2026-09",
@@ -3631,9 +4211,9 @@
    "valor": 1.12552
   },
   "apoyo:arroz:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "alza",
-   "valor": 436.5451336052103
+   "valor": 462.78202931985845
   },
   "apoyo:azucar:espana": {
    "fecha": "2026-09",
@@ -3641,17 +4221,17 @@
    "valor": 1.209312654269999
   },
   "apoyo:azucar:europa": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 0.33031022379126346
+   "fecha": "2026-11",
+   "tendencia": "baja",
+   "valor": 0.3253936143655255
   },
   "apoyo:azucar:global": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 0.3838740438655224
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 0.35250974889598596
   },
   "apoyo:brent:global": {
-   "fecha": "2026-11-24",
+   "fecha": "2026-12-01",
    "info": {
     "ambito": "Global",
     "enlace": "materias/brent.html",
@@ -3691,15 +4271,23 @@
     [
      "2026-11-24",
      83.73620359390677
+    ],
+    [
+     "2026-11-30",
+     90.9950431430145
+    ],
+    [
+     "2026-12-01",
+     90.1072705601907
     ]
    ],
    "tendencia": "mixta",
-   "valor": 83.73620359390677
+   "valor": 90.1072705601907
   },
   "apoyo:cacao:global": {
-   "fecha": "2026-10",
-   "tendencia": "mixta",
-   "valor": 5.133199423783148
+   "fecha": "2026-11",
+   "tendencia": "baja",
+   "valor": 4.826671946421961
   },
   "apoyo:cafe:espana": {
    "fecha": "2026-09",
@@ -3707,14 +4295,14 @@
    "valor": 16.55964169588091
   },
   "apoyo:cafe:global": {
-   "fecha": "2026-10",
-   "tendencia": "mixta",
-   "valor": 6.606204475825269
+   "fecha": "2026-11",
+   "tendencia": "baja",
+   "valor": 6.372291614658208
   },
   "apoyo:carbon:global": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 135.9628299551606
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 132.32673650864703
   },
   "apoyo:cebada:espana": {
    "fecha": "2026-11-16",
@@ -3836,14 +4424,14 @@
    "valor": 656.2
   },
   "apoyo:diesel:espana": {
-   "fecha": "2026-11-23",
+   "fecha": "2026-11-30",
    "tendencia": "mixta",
-   "valor": 1.7922594920000001
+   "valor": 1.731459843
   },
   "apoyo:diesel:europa": {
-   "fecha": "2026-11-23",
+   "fecha": "2026-11-30",
    "tendencia": "mixta",
-   "valor": 2.000240660873459
+   "valor": 1.9548723528764191
   },
   "apoyo:diesel:global": {
    "fecha": "2026-11-30",
@@ -3851,7 +4439,7 @@
    "valor": 5.024784284927484
   },
   "apoyo:electricidad:espana": {
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
    "info": {
     "ambito": "España",
     "enlace": "materias/electricidad.html",
@@ -3947,15 +4535,19 @@
     [
      "2026-12-02",
      223.282
+    ],
+    [
+     "2026-12-03",
+     234.587
     ]
    ],
    "tendencia": "alza",
-   "valor": 223.282
+   "valor": 234.587
   },
   "apoyo:estano:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "mixta",
-   "valor": 46150.5873759815
+   "valor": 39906.81518847866
   },
   "apoyo:estructuras:espana": {
    "fecha": "2026-09",
@@ -3973,12 +4565,12 @@
    "valor": 925.4000000000001
   },
   "apoyo:fosfatos:global": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 716.9517316939559
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 704.8387235617688
   },
   "apoyo:gas:espana": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "info": {
     "ambito": "España",
     "enlace": "materias/gas.html",
@@ -4078,18 +4670,22 @@
     [
      "2026-12-01",
      84.07
+    ],
+    [
+     "2026-12-02",
+     83.71
     ]
    ],
    "tendencia": "mixta",
-   "valor": 84.07
+   "valor": 83.71
   },
   "apoyo:gas:europa": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "alza",
-   "valor": 25.442814535272994
+   "valor": 25.64282455430544
   },
   "apoyo:gas:global": {
-   "fecha": "2026-11-24",
+   "fecha": "2026-12-01",
    "info": {
     "ambito": "EE. UU.",
     "enlace": "materias/gas.html",
@@ -4129,10 +4725,18 @@
     [
      "2026-11-24",
      3.0101249657940343
+    ],
+    [
+     "2026-11-30",
+     2.845603084266569
+    ],
+    [
+     "2026-12-01",
+     2.878885119647933
     ]
    ],
    "tendencia": "mixta",
-   "valor": 3.0101249657940343
+   "valor": 2.878885119647933
   },
   "apoyo:girasol:espana": {
    "fecha": "2026-11-16",
@@ -4140,14 +4744,14 @@
    "valor": 1.340164
   },
   "apoyo:girasol:global": {
-   "fecha": "2026-10",
-   "tendencia": "mixta",
-   "valor": 1.1605137257288942
+   "fecha": "2026-11",
+   "tendencia": "alza",
+   "valor": 1.2165744144206185
   },
   "apoyo:hierro:global": {
-   "fecha": "2026-10",
-   "tendencia": "baja",
-   "valor": 81.05991437904518
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 81.89072628199058
   },
   "apoyo:hormigon:espana": {
    "fecha": "2026-09",
@@ -4190,9 +4794,9 @@
    "valor": 250.36
   },
   "apoyo:maiz:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "mixta",
-   "valor": 202.2034207803275
+   "valor": 191.43990978505084
   },
   "apoyo:manzana:espana": {
    "fecha": "2026-10-12",
@@ -4205,9 +4809,9 @@
    "valor": 0.2329
   },
   "apoyo:naranja:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "baja",
-   "valor": 0.6695477509282367
+   "valor": 0.650787228731051
   },
   "apoyo:niquel:global": {
    "fecha": "2026-12-01",
@@ -4299,9 +4903,9 @@
    "valor": 1.0907
   },
   "apoyo:platano:europa": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 0.9820033680280805
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 0.9761808430965765
   },
   "apoyo:plomo:global": {
    "fecha": "2026-12-01",
@@ -4383,9 +4987,9 @@
    "valor": 2.326
   },
   "apoyo:pollo:global": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 1.6426238156106074
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 1.527542245215939
   },
   "apoyo:potasa:espana": {
    "fecha": "2026-08",
@@ -4393,9 +4997,9 @@
    "valor": 494.5
   },
   "apoyo:potasa:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "mixta",
-   "valor": 319.1510946091262
+   "valor": 320.241548804738
   },
   "apoyo:soja:espana": {
    "fecha": "2026-11-16",
@@ -4403,9 +5007,9 @@
    "valor": 434.85
   },
   "apoyo:soja:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "alza",
-   "valor": 404.406841560655
+   "valor": 406.74201795690686
   },
   "apoyo:ternera:espana": {
    "fecha": "2026-11-16",
@@ -4413,9 +5017,9 @@
    "valor": 6.692100000000001
   },
   "apoyo:ternera:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "mixta",
-   "valor": 6.097348185119809
+   "valor": 6.345175480127747
   },
   "apoyo:tomate:espana": {
    "fecha": "2026-11-16",
@@ -4428,9 +5032,9 @@
    "valor": 246.44
   },
   "apoyo:trigo:global": {
-   "fecha": "2026-10",
+   "fecha": "2026-11",
    "tendencia": "mixta",
-   "valor": 282.9955160590014
+   "valor": 253.98779343531294
   },
   "apoyo:urea:espana": {
    "fecha": "2026-08",
@@ -4438,12 +5042,12 @@
    "valor": 767.4
   },
   "apoyo:urea:global": {
-   "fecha": "2026-10",
-   "tendencia": "alza",
-   "valor": 374.9467405198126
+   "fecha": "2026-11",
+   "tendencia": "mixta",
+   "valor": 374.56420498076045
   },
   "apoyo:wti:global": {
-   "fecha": "2026-11-24",
+   "fecha": "2026-12-01",
    "info": {
     "ambito": "Global",
     "enlace": "materias/wti.html",
@@ -4483,10 +5087,18 @@
     [
      "2026-11-24",
      75.0159627839095
+    ],
+    [
+     "2026-11-30",
+     75.97760234991739
+    ],
+    [
+     "2026-12-01",
+     79.50857247639131
     ]
    ],
    "tendencia": "mixta",
-   "valor": 75.0159627839095
+   "valor": 79.50857247639131
   },
   "apoyo:zinc:espana": {
    "fecha": "2026-09",
