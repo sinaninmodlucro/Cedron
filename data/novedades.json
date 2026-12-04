@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T05:18:45Z",
+ "actualizado": "2026-12-04T06:12:07Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -4090,6 +4090,318 @@
    "nombre": "Mineral de hierro",
    "tipo": "tendencia",
    "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-02",
+   "cambio_pct": 1.3618444630271176,
+   "clave": "apoyo:gas:espana",
+   "dato": "2026-12-03",
+   "diaria": true,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-12-04",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 84.85
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-03",
+   "cambio_pct": 1.9591878492840609,
+   "clave": "apoyo:electricidad:espana",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/electricidad.html",
+   "fecha": "2026-12-04",
+   "materia": "electricidad",
+   "nombre": "Electricidad",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 239.183
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": -2.6315789473684292,
+   "clave": "apoyo:cerdo:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/cerdo.html",
+   "fecha": "2026-12-04",
+   "materia": "cerdo",
+   "nombre": "Cerdo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg canal",
+   "valor": 1.4244999999999999
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.44282029234736786,
+   "clave": "apoyo:pollo:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/pollo.html",
+   "fecha": "2026-12-04",
+   "materia": "pollo",
+   "nombre": "Pollo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg canal",
+   "valor": 2.3363
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.06724346617652532,
+   "clave": "apoyo:ternera:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/ternera.html",
+   "fecha": "2026-12-04",
+   "materia": "ternera",
+   "nombre": "Ternera",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg canal",
+   "valor": 6.6966
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.0,
+   "clave": "apoyo:huevos:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/huevos.html",
+   "fecha": "2026-12-04",
+   "materia": "huevos",
+   "nombre": "Huevos",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/unidad",
+   "valor": 0.119999952
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 1.789482226911221,
+   "clave": "apoyo:trigo:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/trigo.html",
+   "fecha": "2026-12-04",
+   "materia": "trigo",
+   "nombre": "Trigo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 250.85
+  },
+  {
+   "ahora": "alza",
+   "ambito": "España",
+   "antes": "mixta",
+   "clave": "apoyo:trigo:espana",
+   "enlace": "materias/trigo.html",
+   "fecha": "2026-12-04",
+   "materia": "trigo",
+   "nombre": "Trigo",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.0,
+   "clave": "apoyo:arroz:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/arroz.html",
+   "fecha": "2026-12-04",
+   "materia": "arroz",
+   "nombre": "Arroz",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 1.12552
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.6807481867922238,
+   "clave": "apoyo:aove:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/aove.html",
+   "fecha": "2026-12-04",
+   "materia": "aove",
+   "nombre": "Aceite de oliva virgen extra",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/litro",
+   "valor": 2.89914
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": -0.4874030342554958,
+   "clave": "apoyo:girasol:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/girasol.html",
+   "fecha": "2026-12-04",
+   "materia": "girasol",
+   "nombre": "Aceite de girasol",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/litro",
+   "valor": 1.3336320000000002
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.5886869721013488,
+   "clave": "apoyo:patata:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/patata.html",
+   "fecha": "2026-12-04",
+   "materia": "patata",
+   "nombre": "Patata",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.39299999999999996
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": -17.328825021132722,
+   "clave": "apoyo:tomate:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/tomate.html",
+   "fecha": "2026-12-04",
+   "materia": "tomate",
+   "nombre": "Tomate",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.7824
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": -1.0304851867754317,
+   "clave": "apoyo:naranja:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/naranja.html",
+   "fecha": "2026-12-04",
+   "materia": "naranja",
+   "nombre": "Naranja",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.2305
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": -18.786100669294946,
+   "clave": "apoyo:platano:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/platano.html",
+   "fecha": "2026-12-04",
+   "materia": "platano",
+   "nombre": "Plátano",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.8858
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": -9.73198022378351,
+   "clave": "apoyo:cebolla:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/cebolla.html",
+   "fecha": "2026-12-04",
+   "materia": "cebolla",
+   "nombre": "Cebolla",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/kg",
+   "valor": 0.3469
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 0.5432177664163484,
+   "clave": "apoyo:maiz:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/maiz.html",
+   "fecha": "2026-12-04",
+   "materia": "maiz",
+   "nombre": "Maíz",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 251.72
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 1.2370958109376273,
+   "clave": "apoyo:cebada:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/cebada.html",
+   "fecha": "2026-12-04",
+   "materia": "cebada",
+   "nombre": "Cebada",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 237.32
+  },
+  {
+   "ahora": "alza",
+   "ambito": "España",
+   "antes": "mixta",
+   "clave": "apoyo:cebada:espana",
+   "enlace": "materias/cebada.html",
+   "fecha": "2026-12-04",
+   "materia": "cebada",
+   "nombre": "Cebada",
+   "tipo": "tendencia",
+   "tipo_serie": "apoyo"
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-11-16",
+   "cambio_pct": 2.85155800850867,
+   "clave": "apoyo:soja:espana",
+   "dato": "2026-11-23",
+   "diaria": false,
+   "enlace": "materias/soja.html",
+   "fecha": "2026-12-04",
+   "materia": "soja",
+   "nombre": "Soja (harina para pienso)",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 447.25
   }
  ],
  "medidas": [
@@ -4196,9 +4508,9 @@
    "valor": 2558.4701751168973
   },
   "apoyo:aove:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "baja",
-   "valor": 2.8795376
+   "valor": 2.89914
   },
   "apoyo:aove:global": {
    "fecha": "2026-10",
@@ -4206,7 +4518,7 @@
    "valor": 5.026361615893847
   },
   "apoyo:arroz:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
    "valor": 1.12552
   },
@@ -4305,14 +4617,14 @@
    "valor": 132.32673650864703
   },
   "apoyo:cebada:espana": {
-   "fecha": "2026-11-16",
-   "tendencia": "mixta",
-   "valor": 234.42
+   "fecha": "2026-11-23",
+   "tendencia": "alza",
+   "valor": 237.32
   },
   "apoyo:cebolla:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "alza",
-   "valor": 0.38430000000000003
+   "valor": 0.3469
   },
   "apoyo:cemento:espana": {
    "fecha": "2026-09",
@@ -4325,9 +4637,9 @@
    "valor": 159.0
   },
   "apoyo:cerdo:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "baja",
-   "valor": 1.463
+   "valor": 1.4244999999999999
   },
   "apoyo:cerdo:global": {
    "fecha": "2026-10",
@@ -4439,7 +4751,7 @@
    "valor": 5.024784284927484
   },
   "apoyo:electricidad:espana": {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "España",
     "enlace": "materias/electricidad.html",
@@ -4539,10 +4851,14 @@
     [
      "2026-12-03",
      234.587
+    ],
+    [
+     "2026-12-04",
+     239.183
     ]
    ],
    "tendencia": "alza",
-   "valor": 234.587
+   "valor": 239.183
   },
   "apoyo:estano:global": {
    "fecha": "2026-11",
@@ -4570,7 +4886,7 @@
    "valor": 704.8387235617688
   },
   "apoyo:gas:espana": {
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
    "info": {
     "ambito": "España",
     "enlace": "materias/gas.html",
@@ -4674,10 +4990,14 @@
     [
      "2026-12-02",
      83.71
+    ],
+    [
+     "2026-12-03",
+     84.85
     ]
    ],
    "tendencia": "mixta",
-   "valor": 83.71
+   "valor": 84.85
   },
   "apoyo:gas:europa": {
    "fecha": "2026-11",
@@ -4739,9 +5059,9 @@
    "valor": 2.878885119647933
   },
   "apoyo:girasol:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
-   "valor": 1.340164
+   "valor": 1.3336320000000002
   },
   "apoyo:girasol:global": {
    "fecha": "2026-11",
@@ -4764,7 +5084,7 @@
    "valor": 145.7
   },
   "apoyo:huevos:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
    "valor": 0.119999952
   },
@@ -4789,9 +5109,9 @@
    "valor": 267.3739462819811
   },
   "apoyo:maiz:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
-   "valor": 250.36
+   "valor": 251.72
   },
   "apoyo:maiz:global": {
    "fecha": "2026-11",
@@ -4804,9 +5124,9 @@
    "valor": 0.601
   },
   "apoyo:naranja:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "baja",
-   "valor": 0.2329
+   "valor": 0.2305
   },
   "apoyo:naranja:global": {
    "fecha": "2026-11",
@@ -4893,14 +5213,14 @@
    "valor": 445.3
   },
   "apoyo:patata:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "alza",
-   "valor": 0.3907
+   "valor": 0.39299999999999996
   },
   "apoyo:platano:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
-   "valor": 1.0907
+   "valor": 0.8858
   },
   "apoyo:platano:europa": {
    "fecha": "2026-11",
@@ -4982,9 +5302,9 @@
    "valor": 1698.7255890712386
   },
   "apoyo:pollo:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
-   "valor": 2.326
+   "valor": 2.3363
   },
   "apoyo:pollo:global": {
    "fecha": "2026-11",
@@ -5002,9 +5322,9 @@
    "valor": 320.241548804738
   },
   "apoyo:soja:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "alza",
-   "valor": 434.85
+   "valor": 447.25
   },
   "apoyo:soja:global": {
    "fecha": "2026-11",
@@ -5012,9 +5332,9 @@
    "valor": 406.74201795690686
   },
   "apoyo:ternera:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
-   "valor": 6.692100000000001
+   "valor": 6.6966
   },
   "apoyo:ternera:global": {
    "fecha": "2026-11",
@@ -5022,14 +5342,14 @@
    "valor": 6.345175480127747
   },
   "apoyo:tomate:espana": {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-23",
    "tendencia": "mixta",
-   "valor": 0.9464
+   "valor": 0.7824
   },
   "apoyo:trigo:espana": {
-   "fecha": "2026-11-16",
-   "tendencia": "mixta",
-   "valor": 246.44
+   "fecha": "2026-11-23",
+   "tendencia": "alza",
+   "valor": 250.85
   },
   "apoyo:trigo:global": {
    "fecha": "2026-11",
