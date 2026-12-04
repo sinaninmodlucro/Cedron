@@ -1,6 +1,6 @@
 {
  "cobre": {
-  "calculado": "2026-12-04T15:05:23Z",
+  "calculado": "2026-12-04T22:38:52Z",
   "contexto": [
    {
     "dato": "Percentil 11 de los últimos 3 años",
@@ -530,29 +530,29 @@
    ],
    [
     "2026-12",
-    5.52603
+    5.564055
    ]
   ],
   "precio_origen": "precio actual",
-  "precio_usado": 5.52603,
+  "precio_usado": 5.60208,
   "tendencia": {
    "detalle": [
     {
-     "cambio_pct": -7.065293029227238,
+     "cambio_pct": -5.7863125558806905,
      "mes_ref": "2026-11",
      "meses": 1,
      "referencia": 5.946142383316379,
      "sube": false
     },
     {
-     "cambio_pct": -15.829689534347102,
+     "cambio_pct": -14.671325915091893,
      "mes_ref": "2026-09",
      "meses": 3,
      "referencia": 6.565295968885596,
      "sube": false
     },
     {
-     "cambio_pct": 3.375568407285545,
+     "cambio_pct": 4.798237480268153,
      "mes_ref": "2025-12",
      "meses": 12,
      "referencia": 5.345586084932758,
@@ -567,7 +567,7 @@
   }
  },
  "oro": {
-  "calculado": "2026-12-04T15:05:23Z",
+  "calculado": "2026-12-04T22:38:52Z",
   "contexto": [
    {
     "dato": "En 3 meses: tipo real +0,48 puntos; dólar +5,0 %",
@@ -586,7 +586,7 @@
     "puntos": 0
    },
    {
-    "dato": "Ratio 83,16 (media 10 años: 80,67)",
+    "dato": "Ratio 82,55 (media 10 años: 80,66)",
     "explicacion": "Frente al otro metal, el activo está en su rango habitual.",
     "fecha": "2026-12",
     "id": "ratio",
@@ -1113,29 +1113,29 @@
    ],
    [
     "2026-12",
-    3644.5966
+    3717.5298949999997
    ]
   ],
   "precio_origen": "precio actual",
-  "precio_usado": 3644.5966,
+  "precio_usado": 3790.46319,
   "tendencia": {
    "detalle": [
     {
-     "cambio_pct": -4.616681496990315,
+     "cambio_pct": -0.7991837215388653,
      "mes_ref": "2026-11",
      "meses": 1,
      "referencia": 3821.0,
      "sube": false
     },
     {
-     "cambio_pct": -15.614804352859457,
+     "cambio_pct": -12.237481129891181,
      "mes_ref": "2026-09",
      "meses": 3,
      "referencia": 4319.0,
      "sube": false
     },
     {
-     "cambio_pct": -15.418969598514742,
+     "cambio_pct": -12.033808540264568,
      "mes_ref": "2025-12",
      "meses": 12,
      "referencia": 4309.0,
@@ -1150,7 +1150,7 @@
   }
  },
  "paladio": {
-  "calculado": "2026-12-04T15:05:23Z",
+  "calculado": "2026-12-04T22:38:52Z",
   "contexto": [
    {
     "dato": "En 3 meses: tipo real +0,48 puntos; dólar +5,0 %",
@@ -1176,15 +1176,15 @@
    ],
    [
     "2026-12",
-    895.58015
+    937.0357200000001
    ]
   ],
   "precio_origen": "precio actual",
-  "precio_usado": 895.58015,
+  "precio_usado": 978.49129,
   "tendencia": null
  },
  "plata": {
-  "calculado": "2026-12-04T15:05:23Z",
+  "calculado": "2026-12-04T22:38:52Z",
   "contexto": [
    {
     "dato": "En 3 meses: tipo real +0,48 puntos; dólar +5,0 %",
@@ -1203,7 +1203,7 @@
     "puntos": 1
    },
    {
-    "dato": "Ratio 83,16 (media 10 años: 80,67)",
+    "dato": "Ratio 82,55 (media 10 años: 80,66)",
     "explicacion": "Frente al otro metal, el activo está en su rango habitual.",
     "fecha": "2026-12",
     "id": "ratio",
@@ -1730,29 +1730,29 @@
    ],
    [
     "2026-12",
-    43.82864
+    45.03143
    ]
   ],
   "precio_origen": "precio actual",
-  "precio_usado": 43.82864,
+  "precio_usado": 46.23422,
   "tendencia": {
    "detalle": [
     {
-     "cambio_pct": -7.534514767932487,
+     "cambio_pct": -2.4594514767932396,
      "mes_ref": "2026-11",
      "meses": 1,
      "referencia": 47.4,
      "sube": false
     },
     {
-     "cambio_pct": -32.15380804953559,
+     "cambio_pct": -28.42999999999999,
      "mes_ref": "2026-09",
      "meses": 3,
      "referencia": 64.6,
      "sube": false
     },
     {
-     "cambio_pct": -29.64905296950241,
+     "cambio_pct": -25.787768860353122,
      "mes_ref": "2025-12",
      "meses": 12,
      "referencia": 62.3,
@@ -1767,7 +1767,7 @@
   }
  },
  "platino": {
-  "calculado": "2026-12-04T15:05:23Z",
+  "calculado": "2026-12-04T22:38:52Z",
   "contexto": [
    {
     "dato": "En 3 meses: tipo real +0,48 puntos; dólar +5,0 %",
@@ -2313,29 +2313,29 @@
    ],
    [
     "2026-12",
-    1323.04023
+    1352.0102550000001
    ]
   ],
   "precio_origen": "precio actual",
-  "precio_usado": 1323.04023,
+  "precio_usado": 1380.98028,
   "tendencia": {
    "detalle": [
     {
-     "cambio_pct": -6.893720619282195,
+     "cambio_pct": -2.8163068261787494,
      "mes_ref": "2026-11",
      "meses": 1,
      "referencia": 1421.0,
      "sube": false
     },
     {
-     "cambio_pct": -25.838552130044835,
+     "cambio_pct": -22.590791479820627,
      "mes_ref": "2026-09",
      "meses": 3,
      "referencia": 1784.0,
      "sube": false
     },
     {
-     "cambio_pct": -30.108809825673532,
+     "cambio_pct": -27.048057052297935,
      "mes_ref": "2025-12",
      "meses": 12,
      "referencia": 1893.0,

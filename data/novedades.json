@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T15:05:23Z",
+ "actualizado": "2026-12-04T22:38:52Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -4418,6 +4418,86 @@
    "tipo_serie": "apoyo",
    "unidad": "€/MWh",
    "valor": 220.579
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-12-01",
+   "cambio_pct": 3.2181803878762905,
+   "clave": "apoyo:aluminio:global",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/aluminio.html",
+   "fecha": "2026-12-04",
+   "materia": "aluminio",
+   "nombre": "Aluminio",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 2640.8063605221737
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-12-01",
+   "cambio_pct": 2.3711106743110166,
+   "clave": "apoyo:cobre_industrial:global",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/cobre_industrial.html",
+   "fecha": "2026-12-04",
+   "materia": "cobre_industrial",
+   "nombre": "Cobre",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 11434.550143134895
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-12-01",
+   "cambio_pct": -0.18703328685968357,
+   "clave": "apoyo:zinc:global",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/zinc.html",
+   "fecha": "2026-12-04",
+   "materia": "zinc",
+   "nombre": "Zinc",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 3285.0106471622994
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-12-01",
+   "cambio_pct": -0.6244316747944123,
+   "clave": "apoyo:niquel:global",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/niquel.html",
+   "fecha": "2026-12-04",
+   "materia": "niquel",
+   "nombre": "Níquel",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 14468.311341542449
+  },
+  {
+   "ambito": "Global",
+   "anterior": "2026-12-01",
+   "cambio_pct": 2.3602923728196945,
+   "clave": "apoyo:plomo:global",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/plomo.html",
+   "fecha": "2026-12-04",
+   "materia": "plomo",
+   "nombre": "Plomo",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/tonelada",
+   "valor": 1738.8204795852234
   }
  ],
  "medidas": [
@@ -4450,7 +4530,7 @@
    "valor": 2955.5400750027966
   },
   "apoyo:aluminio:global": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "Global",
     "enlace": "materias/aluminio.html",
@@ -4518,10 +4598,14 @@
     [
      "2026-12-01",
      2558.4701751168973
+    ],
+    [
+     "2026-12-04",
+     2640.8063605221737
     ]
    ],
    "tendencia": "mixta",
-   "valor": 2558.4701751168973
+   "valor": 2640.8063605221737
   },
   "apoyo:aove:espana": {
    "fecha": "2026-11-23",
@@ -4673,7 +4757,7 @@
    "valor": 12225.151488900912
   },
   "apoyo:cobre_industrial:global": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "Global",
     "enlace": "materias/cobre_industrial.html",
@@ -4741,10 +4825,14 @@
     [
      "2026-12-01",
      11169.704097001926
+    ],
+    [
+     "2026-12-04",
+     11434.550143134895
     ]
    ],
    "tendencia": "mixta",
-   "valor": 11169.704097001926
+   "valor": 11434.550143134895
   },
   "apoyo:complejo:espana": {
    "fecha": "2026-08",
@@ -5154,7 +5242,7 @@
    "valor": 0.650787228731051
   },
   "apoyo:niquel:global": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "Global",
     "enlace": "materias/niquel.html",
@@ -5222,10 +5310,14 @@
     [
      "2026-12-01",
      14559.223746218024
+    ],
+    [
+     "2026-12-04",
+     14468.311341542449
     ]
    ],
    "tendencia": "alza",
-   "valor": 14559.223746218024
+   "valor": 14468.311341542449
   },
   "apoyo:nitrato:espana": {
    "fecha": "2026-08",
@@ -5248,7 +5340,7 @@
    "valor": 0.9761808430965765
   },
   "apoyo:plomo:global": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "Global",
     "enlace": "materias/plomo.html",
@@ -5316,10 +5408,14 @@
     [
      "2026-12-01",
      1698.7255890712386
+    ],
+    [
+     "2026-12-04",
+     1738.8204795852234
     ]
    ],
    "tendencia": "alza",
-   "valor": 1698.7255890712386
+   "valor": 1738.8204795852234
   },
   "apoyo:pollo:espana": {
    "fecha": "2026-11-23",
@@ -5451,7 +5547,7 @@
    "valor": 3165.4771130218296
   },
   "apoyo:zinc:global": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "Global",
     "enlace": "materias/zinc.html",
@@ -5519,35 +5615,39 @@
     [
      "2026-12-01",
      3291.166223526176
+    ],
+    [
+     "2026-12-04",
+     3285.0106471622994
     ]
    ],
    "tendencia": "mixta",
-   "valor": 3291.166223526176
+   "valor": 3285.0106471622994
   },
   "metal:cobre": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "tendencia": "mixta",
-   "valor": 5.52603
+   "valor": 5.60208
   },
   "metal:oro": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "tendencia": "baja",
-   "valor": 3644.5966
+   "valor": 3790.46319
   },
   "metal:paladio": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "tendencia": null,
-   "valor": 895.58015
+   "valor": 978.49129
   },
   "metal:plata": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "tendencia": "baja",
-   "valor": 43.82864
+   "valor": 46.23422
   },
   "metal:platino": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-04",
    "tendencia": "baja",
-   "valor": 1323.04023
+   "valor": 1380.98028
   }
  }
 }

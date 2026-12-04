@@ -4225,40 +4225,40 @@
  },
  "2026-12-04": {
   "alimentos": {
-   "alza": 9,
-   "baja": 5,
-   "importantes": 6,
-   "noticias": 53
+   "alza": 15,
+   "baja": 8,
+   "importantes": 13,
+   "noticias": 78
   },
   "cobre": {
    "alza": 4,
    "baja": 6,
-   "importantes": 3,
-   "noticias": 23
+   "importantes": 5,
+   "noticias": 29
   },
   "construccion": {
-   "alza": 6,
+   "alza": 7,
    "baja": 5,
-   "importantes": 7,
-   "noticias": 37
+   "importantes": 8,
+   "noticias": 42
   },
   "energia": {
-   "alza": 18,
-   "baja": 50,
-   "importantes": 27,
-   "noticias": 160
+   "alza": 24,
+   "baja": 66,
+   "importantes": 36,
+   "noticias": 208
   },
   "m:acero": {
-   "alza": 3,
+   "alza": 4,
    "baja": 1,
-   "importantes": 6,
-   "noticias": 22
+   "importantes": 7,
+   "noticias": 25
   },
   "m:aluminio": {
    "alza": 0,
    "baja": 2,
    "importantes": 1,
-   "noticias": 6
+   "noticias": 7
   },
   "m:aove": {
    "alza": 2,
@@ -4267,16 +4267,16 @@
    "noticias": 4
   },
   "m:arroz": {
-   "alza": 0,
-   "baja": 1,
+   "alza": 1,
+   "baja": 0,
    "importantes": 0,
    "noticias": 1
   },
   "m:azucar": {
    "alza": 0,
-   "baja": 1,
+   "baja": 2,
    "importantes": 0,
-   "noticias": 1
+   "noticias": 2
   },
   "m:cacao": {
    "alza": 1,
@@ -4297,10 +4297,10 @@
    "noticias": 4
   },
   "m:cebada": {
-   "alza": 0,
+   "alza": 1,
    "baja": 0,
-   "importantes": 0,
-   "noticias": 1
+   "importantes": 1,
+   "noticias": 3
   },
   "m:cemento": {
    "alza": 2,
@@ -4308,29 +4308,35 @@
    "importantes": 0,
    "noticias": 3
   },
+  "m:cerdo": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 1,
+   "noticias": 3
+  },
   "m:cobre": {
    "alza": 4,
    "baja": 5,
-   "importantes": 3,
-   "noticias": 20
+   "importantes": 5,
+   "noticias": 26
   },
   "m:diesel": {
-   "alza": 2,
-   "baja": 11,
-   "importantes": 3,
-   "noticias": 45
+   "alza": 3,
+   "baja": 13,
+   "importantes": 5,
+   "noticias": 54
   },
   "m:electricidad": {
    "alza": 2,
    "baja": 3,
    "importantes": 0,
-   "noticias": 12
+   "noticias": 14
   },
   "m:fertilizantes": {
    "alza": 2,
-   "baja": 0,
-   "importantes": 0,
-   "noticias": 4
+   "baja": 2,
+   "importantes": 1,
+   "noticias": 8
   },
   "m:frutas": {
    "alza": 0,
@@ -4339,70 +4345,94 @@
    "noticias": 1
   },
   "m:gas": {
-   "alza": 2,
-   "baja": 4,
-   "importantes": 2,
-   "noticias": 13
+   "alza": 7,
+   "baja": 7,
+   "importantes": 5,
+   "noticias": 30
   },
-  "m:maiz": {
-   "alza": 0,
-   "baja": 1,
+  "m:girasol": {
+   "alza": 1,
+   "baja": 0,
+   "importantes": 1,
+   "noticias": 1
+  },
+  "m:leche": {
+   "alza": 2,
+   "baja": 0,
    "importantes": 0,
    "noticias": 5
+  },
+  "m:maiz": {
+   "alza": 1,
+   "baja": 1,
+   "importantes": 1,
+   "noticias": 7
   },
   "m:naranja": {
    "alza": 1,
    "baja": 0,
-   "importantes": 2,
-   "noticias": 4
+   "importantes": 3,
+   "noticias": 5
   },
   "m:petroleo": {
    "alza": 9,
-   "baja": 29,
-   "importantes": 16,
-   "noticias": 65
+   "baja": 40,
+   "importantes": 21,
+   "noticias": 82
+  },
+  "m:pollo": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 1,
+   "noticias": 2
   },
   "m:soja": {
    "alza": 1,
    "baja": 1,
-   "importantes": 2,
-   "noticias": 8
+   "importantes": 3,
+   "noticias": 9
   },
   "m:trigo": {
    "alza": 1,
    "baja": 0,
-   "importantes": 1,
-   "noticias": 11
+   "importantes": 2,
+   "noticias": 15
   },
   "m:vacuno": {
    "alza": 0,
    "baja": 0,
    "importantes": 0,
-   "noticias": 2
+   "noticias": 3
   },
   "m:zinc": {
    "alza": 2,
    "baja": 1,
    "importantes": 0,
-   "noticias": 7
+   "noticias": 9
   },
   "oro": {
-   "alza": 26,
-   "baja": 23,
-   "importantes": 7,
-   "noticias": 138
+   "alza": 24,
+   "baja": 30,
+   "importantes": 13,
+   "noticias": 161
+  },
+  "paladio": {
+   "alza": 0,
+   "baja": 0,
+   "importantes": 0,
+   "noticias": 1
   },
   "plata": {
-   "alza": 10,
-   "baja": 18,
-   "importantes": 2,
-   "noticias": 61
+   "alza": 13,
+   "baja": 21,
+   "importantes": 4,
+   "noticias": 82
   },
   "platino": {
    "alza": 0,
-   "baja": 4,
-   "importantes": 2,
-   "noticias": 7
+   "baja": 2,
+   "importantes": 1,
+   "noticias": 9
   }
  }
 }
