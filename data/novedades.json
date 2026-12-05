@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T22:38:52Z",
+ "actualizado": "2026-12-05T04:32:34Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -4498,6 +4498,22 @@
    "tipo_serie": "apoyo",
    "unidad": "€/tonelada",
    "valor": 1738.8204795852234
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-03",
+   "cambio_pct": -3.453152622274591,
+   "clave": "apoyo:gas:espana",
+   "dato": "2026-12-04",
+   "diaria": true,
+   "enlace": "materias/gas.html",
+   "fecha": "2026-12-05",
+   "materia": "gas",
+   "nombre": "Gas natural",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 81.92
   }
  ],
  "medidas": [
@@ -4994,7 +5010,7 @@
    "valor": 704.8387235617688
   },
   "apoyo:gas:espana": {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "info": {
     "ambito": "España",
     "enlace": "materias/gas.html",
@@ -5102,10 +5118,14 @@
     [
      "2026-12-03",
      84.85
+    ],
+    [
+     "2026-12-04",
+     81.92
     ]
    ],
    "tendencia": "mixta",
-   "valor": 84.85
+   "valor": 81.92
   },
   "apoyo:gas:europa": {
    "fecha": "2026-11",
