@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T04:32:34Z",
+ "actualizado": "2026-12-05T14:32:57Z",
  "eventos": [
   {
    "ambito": "EE. UU.",
@@ -4514,6 +4514,22 @@
    "tipo_serie": "apoyo",
    "unidad": "€/MWh",
    "valor": 81.92
+  },
+  {
+   "ambito": "España",
+   "anterior": "2026-12-05",
+   "cambio_pct": -4.68448945729194,
+   "clave": "apoyo:electricidad:espana",
+   "dato": "2026-12-06",
+   "diaria": true,
+   "enlace": "materias/electricidad.html",
+   "fecha": "2026-12-05",
+   "materia": "electricidad",
+   "nombre": "Electricidad",
+   "tipo": "dato",
+   "tipo_serie": "apoyo",
+   "unidad": "€/MWh",
+   "valor": 210.246
   }
  ],
  "medidas": [
@@ -4871,7 +4887,7 @@
    "valor": 5.024784284927484
   },
   "apoyo:electricidad:espana": {
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "info": {
     "ambito": "España",
     "enlace": "materias/electricidad.html",
@@ -4979,10 +4995,14 @@
     [
      "2026-12-05",
      220.579
+    ],
+    [
+     "2026-12-06",
+     210.246
     ]
    ],
    "tendencia": "alza",
-   "valor": 220.579
+   "valor": 210.246
   },
   "apoyo:estano:global": {
    "fecha": "2026-11",
